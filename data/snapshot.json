@@ -1,24 +1,11 @@
 {
   "schemaVersion": 1,
   "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "generatedAt": "2026-12-08T14:39:57+00:00",
+  "generatedAt": "2026-12-08T15:15:05+00:00",
   "sources": {
-    "platformToken": {
-      "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:53+00:00",
-      "sourceAsOf": "2026-12-08T14:39:37.014Z",
-      "url": "https://www.stonkfun.xyz/api/v2/revenue/platform-token",
-      "data": {
-        "platformTokenMint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-        "priceUsd": 0.05620496141185745,
-        "marketCapUsd": 42664760.524669595,
-        "supplyTokens": 759092426.2367468,
-        "generatedAt": "2026-12-08T14:39:37.014Z"
-      }
-    },
     "markets": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:53+00:00",
+      "fetchedAt": "2026-12-08T15:15:04+00:00",
       "sourceAsOf": null,
       "url": "https://api.dexscreener.com/latest/dex/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
       "data": {
@@ -42,50 +29,50 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009443",
-            "priceUsd": "0.05643",
+            "priceNative": "0.0009237",
+            "priceUsd": "0.05456",
             "txns": {
               "m5": {
-                "buys": 15,
-                "sells": 72
+                "buys": 7,
+                "sells": 10
               },
               "h1": {
-                "buys": 154,
-                "sells": 218
+                "buys": 291,
+                "sells": 394
               },
               "h6": {
-                "buys": 1044,
-                "sells": 1423
+                "buys": 1159,
+                "sells": 1496
               },
               "h24": {
-                "buys": 6701,
-                "sells": 7575
+                "buys": 6845,
+                "sells": 7494
               }
             },
             "volume": {
-              "h24": 1305435.76,
-              "h6": 277225.72,
-              "h1": 30638.69,
-              "m5": 2701.6
+              "h24": 1310320.52,
+              "h6": 288736.38,
+              "h1": 60553.02,
+              "m5": 840.57
             },
             "priceChange": {
-              "m5": 0.6,
-              "h1": 3.38,
-              "h6": 7.96,
-              "h24": 24.23
+              "m5": 0.01,
+              "h1": -0.58,
+              "h6": 1.29,
+              "h24": 15.61
             },
             "liquidity": {
-              "base": 3165785,
-              "quote": 4722.3821,
-              "usd": 460860.47
+              "base": 3245665,
+              "quote": 4646.2182,
+              "usd": 451563.62
             },
-            "fdv": 56431781,
-            "marketCap": 56431781,
+            "fdv": 54568628,
+            "marketCap": 54568628,
             "pairCreatedAt": 1786531900000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -122,50 +109,50 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009382",
-            "priceUsd": "0.05606",
+            "priceNative": "0.0009164",
+            "priceUsd": "0.05413",
             "txns": {
               "m5": {
-                "buys": 9,
-                "sells": 1
+                "buys": 1,
+                "sells": 2
               },
               "h1": {
-                "buys": 110,
-                "sells": 16
+                "buys": 85,
+                "sells": 132
               },
               "h6": {
-                "buys": 346,
-                "sells": 223
+                "buys": 341,
+                "sells": 341
               },
               "h24": {
-                "buys": 12837,
-                "sells": 11476
+                "buys": 12827,
+                "sells": 11596
               }
             },
             "volume": {
-              "h24": 1981380.46,
-              "h6": 322772.72,
-              "h1": 64625.34,
-              "m5": 10208.25
+              "h24": 2009158.82,
+              "h6": 340837.59,
+              "h1": 106017.81,
+              "m5": 29.45
             },
             "priceChange": {
-              "m5": -0.78,
-              "h1": 3.63,
-              "h6": 8.25,
-              "h24": 21.22
+              "m5": -1.29,
+              "h1": -1.53,
+              "h6": 0.75,
+              "h24": 14.02
             },
             "liquidity": {
-              "base": 8934348,
-              "quote": 7112.8882,
-              "usd": 926001.96
+              "base": 9682504,
+              "quote": 6435.2371,
+              "usd": 904314.85
             },
-            "fdv": 56068529,
-            "marketCap": 56068529,
+            "fdv": 54137378,
+            "marketCap": 54137378,
             "pairCreatedAt": 1785902293000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -202,50 +189,50 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05659",
-            "priceUsd": "0.05659",
+            "priceNative": "0.05459",
+            "priceUsd": "0.05459",
             "txns": {
               "m5": {
                 "buys": 7,
-                "sells": 14
+                "sells": 21
               },
               "h1": {
-                "buys": 148,
-                "sells": 100
+                "buys": 179,
+                "sells": 179
               },
               "h6": {
-                "buys": 712,
-                "sells": 629
+                "buys": 743,
+                "sells": 760
               },
               "h24": {
-                "buys": 3257,
-                "sells": 3004
+                "buys": 3247,
+                "sells": 3121
               }
             },
             "volume": {
-              "h24": 216976.04,
-              "h6": 56731.82,
-              "h1": 8371.65,
-              "m5": 859.56
+              "h24": 221957.07,
+              "h6": 62510.97,
+              "h1": 12806.95,
+              "m5": 526.87
             },
             "priceChange": {
-              "m5": 0.29,
-              "h1": 3.79,
-              "h6": 8.57,
-              "h24": 24.48
+              "m5": -0.41,
+              "h1": -0.32,
+              "h6": 1.13,
+              "h24": 15.87
             },
             "liquidity": {
-              "base": 2600573,
-              "quote": 28632,
-              "usd": 175811.37
+              "base": 2644000,
+              "quote": 26238,
+              "usd": 170601.23
             },
-            "fdv": 56594934,
-            "marketCap": 56594934,
+            "fdv": 54599983,
+            "marketCap": 54599983,
             "pairCreatedAt": 1788857970000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -282,50 +269,50 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05660",
-            "priceUsd": "0.05660",
+            "priceNative": "0.05451",
+            "priceUsd": "0.05451",
             "txns": {
               "m5": {
-                "buys": 23,
-                "sells": 78
+                "buys": 28,
+                "sells": 24
               },
               "h1": {
-                "buys": 276,
-                "sells": 524
+                "buys": 634,
+                "sells": 664
               },
               "h6": {
-                "buys": 2064,
-                "sells": 2700
+                "buys": 2372,
+                "sells": 2638
               },
               "h24": {
-                "buys": 12502,
-                "sells": 14193
+                "buys": 12830,
+                "sells": 14304
               }
             },
             "volume": {
-              "h24": 324372.08,
-              "h6": 51971.53,
-              "h1": 7771.32,
-              "m5": 679.84
+              "h24": 329728.85,
+              "h6": 55115.92,
+              "h1": 12323.03,
+              "m5": 732.85
             },
             "priceChange": {
-              "m5": 0.37,
-              "h1": 3.79,
-              "h6": 8.76,
-              "h24": 24.75
+              "m5": -0.65,
+              "h1": -0.61,
+              "h6": 1.09,
+              "h24": 15.63
             },
             "liquidity": {
-              "base": 657395,
-              "quote": 7667.3591,
-              "usd": 44876.2
+              "base": 672095,
+              "quote": 6843.8745,
+              "usd": 43484.61
             },
-            "fdv": 56600363,
-            "marketCap": 56600363,
+            "fdv": 54517197,
+            "marketCap": 54517197,
             "pairCreatedAt": 1791093460000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -362,50 +349,50 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009447",
-            "priceUsd": "0.05648",
+            "priceNative": "0.0009240",
+            "priceUsd": "0.05458",
             "txns": {
               "m5": {
-                "buys": 14,
+                "buys": 3,
                 "sells": 14
               },
               "h1": {
-                "buys": 125,
-                "sells": 70
+                "buys": 164,
+                "sells": 164
               },
               "h6": {
-                "buys": 654,
-                "sells": 543
+                "buys": 684,
+                "sells": 634
               },
               "h24": {
-                "buys": 3399,
-                "sells": 2863
+                "buys": 3434,
+                "sells": 2973
               }
             },
             "volume": {
-              "h24": 159044.75,
-              "h6": 43728.14,
-              "h1": 5878.76,
-              "m5": 1047.26
+              "h24": 163099.09,
+              "h6": 46343.93,
+              "h1": 9503.28,
+              "m5": 326.88
             },
             "priceChange": {
-              "m5": 0.66,
-              "h1": 3.49,
-              "h6": 8.08,
-              "h24": 24.24
+              "m5": -0.44,
+              "h1": -0.22,
+              "h6": 1.26,
+              "h24": 15.53
             },
             "liquidity": {
-              "base": 1188707,
-              "quote": 237.1291,
-              "usd": 81324.81
+              "base": 1215226,
+              "quote": 212.311,
+              "usd": 78873.47
             },
-            "fdv": 56487302,
-            "marketCap": 56487302,
+            "fdv": 54584274,
+            "marketCap": 54584274,
             "pairCreatedAt": 1788942672000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -442,50 +429,49 @@
               "name": "SP500 xStock",
               "symbol": "SPYx"
             },
-            "priceNative": "0.00007705",
-            "priceUsd": "0.05618",
+            "priceNative": "0.00007470",
+            "priceUsd": "0.05441",
             "txns": {
               "m5": {
-                "buys": 7,
-                "sells": 5
+                "buys": 0,
+                "sells": 1
               },
               "h1": {
-                "buys": 59,
-                "sells": 11
+                "buys": 61,
+                "sells": 38
               },
               "h6": {
-                "buys": 292,
-                "sells": 70
+                "buys": 195,
+                "sells": 99
               },
               "h24": {
-                "buys": 777,
-                "sells": 781
+                "buys": 745,
+                "sells": 811
               }
             },
             "volume": {
-              "h24": 146687.94,
-              "h6": 43272.55,
-              "h1": 7124.19,
-              "m5": 1565.61
+              "h24": 158526.62,
+              "h6": 56979.73,
+              "h1": 26712.13,
+              "m5": 0.7
             },
             "priceChange": {
-              "m5": 0.64,
-              "h1": 2.64,
-              "h6": 7.49,
-              "h24": 23.05
+              "h1": -0.52,
+              "h6": 1.65,
+              "h24": 11.06
             },
             "liquidity": {
-              "base": 7325646,
-              "quote": 724.5745,
-              "usd": 939848.2
+              "base": 7459479,
+              "quote": 713.2907,
+              "usd": 925470.76
             },
-            "fdv": 56181171,
-            "marketCap": 56181171,
+            "fdv": 54415597,
+            "marketCap": 54415597,
             "pairCreatedAt": 1784833637000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -522,48 +508,48 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009426",
-            "priceUsd": "0.05637",
+            "priceNative": "0.0009282",
+            "priceUsd": "0.05473",
             "txns": {
               "m5": {
                 "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 18,
-                "sells": 0
+                "buys": 15,
+                "sells": 13
               },
               "h6": {
-                "buys": 64,
-                "sells": 41
+                "buys": 60,
+                "sells": 54
               },
               "h24": {
-                "buys": 239,
-                "sells": 131
+                "buys": 237,
+                "sells": 144
               }
             },
             "volume": {
-              "h24": 6256.97,
-              "h6": 1806.98,
-              "h1": 312.4
+              "h24": 6421.14,
+              "h6": 1921.82,
+              "h1": 513.26
             },
             "priceChange": {
-              "h1": 4.03,
-              "h6": 7.15,
-              "h24": 22.33
+              "h1": -0.4,
+              "h6": 1.42,
+              "h24": 15.29
             },
             "liquidity": {
-              "base": 228071,
-              "quote": 111.5331,
-              "usd": 19529.39
+              "base": 230863,
+              "quote": 108.9574,
+              "usd": 19062.4
             },
-            "fdv": 56379690,
-            "marketCap": 56379690,
+            "fdv": 54738873,
+            "marketCap": 54738873,
             "pairCreatedAt": 1785967409000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -612,7 +598,7 @@
                 "sells": 0
               },
               "h6": {
-                "buys": 48,
+                "buys": 44,
                 "sells": 0
               },
               "h24": {
@@ -622,10 +608,10 @@
             },
             "volume": {
               "h24": 2327.52,
-              "h6": 763.09
+              "h6": 720.45
             },
             "priceChange": {
-              "h6": 6.23,
+              "h6": 5.86,
               "h24": 17.32
             },
             "liquidity": {
@@ -639,7 +625,7 @@
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -676,50 +662,48 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05546",
-            "priceUsd": "0.05546",
+            "priceNative": "0.05514",
+            "priceUsd": "0.05514",
             "txns": {
               "m5": {
-                "buys": 7,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 10,
-                "sells": 0
+                "buys": 12,
+                "sells": 6
               },
               "h6": {
-                "buys": 62,
-                "sells": 27
+                "buys": 57,
+                "sells": 33
               },
               "h24": {
-                "buys": 261,
-                "sells": 77
+                "buys": 247,
+                "sells": 83
               }
             },
             "volume": {
-              "h24": 5059.48,
-              "h6": 1411.28,
-              "h1": 74.38,
-              "m5": 20.03
+              "h24": 4899.26,
+              "h6": 1447.42,
+              "h1": 196.89
             },
             "priceChange": {
-              "m5": 0.12,
-              "h1": 0.46,
-              "h6": 5.11,
-              "h24": 20.94
+              "h1": -0.12,
+              "h6": 4.02,
+              "h24": 15.36
             },
             "liquidity": {
-              "base": 113263,
-              "quote": 7008.7066,
-              "usd": 13290.93
+              "base": 114928,
+              "quote": 6919.1025,
+              "usd": 13257.16
             },
-            "fdv": 55465769,
-            "marketCap": 55465769,
+            "fdv": 55147836,
+            "marketCap": 55147836,
             "pairCreatedAt": 1791102653000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -757,49 +741,47 @@
               "symbol": "USELESS"
             },
             "priceNative": "0.6733",
-            "priceUsd": "0.05641",
+            "priceUsd": "0.05620",
             "txns": {
               "m5": {
-                "buys": 3,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 3,
+                "buys": 4,
                 "sells": 0
               },
               "h6": {
-                "buys": 12,
+                "buys": 13,
                 "sells": 8
               },
               "h24": {
-                "buys": 23,
+                "buys": 24,
                 "sells": 14
               }
             },
             "volume": {
-              "h24": 402.78,
-              "h6": 246.54,
-              "h1": 39.63,
-              "m5": 39.63
+              "h24": 402.82,
+              "h6": 246.59,
+              "h1": 39.67
             },
             "priceChange": {
-              "m5": 2.62,
-              "h1": 2.62,
-              "h6": 8.6,
-              "h24": 11.95
+              "h1": 2.24,
+              "h6": 8.2,
+              "h24": 11.54
             },
             "liquidity": {
-              "base": 206799,
-              "quote": 8152.4718,
-              "usd": 12349.24
+              "base": 206798,
+              "quote": 8152.9709,
+              "usd": 12303.8
             },
-            "fdv": 56413232,
-            "marketCap": 56413232,
+            "fdv": 56205681,
+            "marketCap": 56205681,
             "pairCreatedAt": 1790157889000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -840,7 +822,7 @@
             "priceUsd": "0.05643",
             "txns": {
               "m5": {
-                "buys": 2,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
@@ -859,11 +841,9 @@
             "volume": {
               "h24": 1040.99,
               "h6": 321.85,
-              "h1": 71.76,
-              "m5": 36.2
+              "h1": 71.76
             },
             "priceChange": {
-              "m5": -0.09,
               "h1": 5.21,
               "h6": -4.6,
               "h24": 18.14
@@ -879,7 +859,7 @@
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -916,130 +896,48 @@
               "name": "Ventoor Capitalist Fund",
               "symbol": "VCF"
             },
-            "priceNative": "988.4452",
+            "priceNative": "988.5818",
             "priceUsd": "0.04863",
             "txns": {
               "m5": {
-                "buys": 4,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 27,
+                "buys": 28,
                 "sells": 0
               },
               "h6": {
-                "buys": 111,
+                "buys": 113,
                 "sells": 0
               },
               "h24": {
-                "buys": 126,
+                "buys": 128,
                 "sells": 0
               }
             },
             "volume": {
-              "h24": 8.22,
-              "h6": 8.22,
-              "h1": 4.77,
-              "m5": 0.65
+              "h24": 8.7,
+              "h6": 8.7,
+              "h1": 5.13
             },
             "priceChange": {
-              "m5": 0.03,
-              "h1": 0.18,
-              "h6": 1.09,
-              "h24": 1.49
+              "h1": 0.19,
+              "h6": 1.1,
+              "h24": 1.5
             },
             "liquidity": {
-              "base": 109998,
-              "quote": 108731011,
-              "usd": 10698.73
+              "base": 109988,
+              "quote": 108740783,
+              "usd": 10699.46
             },
-            "fdv": 36915274,
-            "marketCap": 36915274,
+            "fdv": 36920376,
+            "marketCap": 36920376,
             "pairCreatedAt": 1785707476000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
-              "websites": [
-                {
-                  "url": "https://www.stonkfun.xyz/",
-                  "label": "Website"
-                }
-              ],
-              "socials": [
-                {
-                  "url": "https://x.com/LaunchOnSF",
-                  "type": "twitter"
-                },
-                {
-                  "url": "https://t.me/StonkFunXyz",
-                  "type": "telegram"
-                }
-              ]
-            }
-          },
-          {
-            "chainId": "solana",
-            "dexId": "meteora",
-            "url": "https://dexscreener.com/solana/31ytub4npc2hyussqa9cvkhtrdcfyqlrxfxxujfbkkg3",
-            "pairAddress": "31yTUB4NPC2HyuSSqa9CVkHtrdCFYqLrXfXXUjfbkKg3",
-            "labels": [
-              "DLMM Pro"
-            ],
-            "baseToken": {
-              "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-              "name": "STONK",
-              "symbol": "STONK"
-            },
-            "quoteToken": {
-              "address": "So11111111111111111111111111111111111111112",
-              "name": "Wrapped SOL",
-              "symbol": "SOL"
-            },
-            "priceNative": "0.0009442",
-            "priceUsd": "0.05660",
-            "txns": {
-              "m5": {
-                "buys": 8,
-                "sells": 5
-              },
-              "h1": {
-                "buys": 74,
-                "sells": 46
-              },
-              "h6": {
-                "buys": 388,
-                "sells": 317
-              },
-              "h24": {
-                "buys": 2176,
-                "sells": 2218
-              }
-            },
-            "volume": {
-              "h24": 2667.37,
-              "h6": 578.78,
-              "h1": 105.28,
-              "m5": 6.45
-            },
-            "priceChange": {
-              "m5": 0.76,
-              "h1": 3.96,
-              "h6": 8.52,
-              "h24": 24.36
-            },
-            "liquidity": {
-              "base": 801.05959,
-              "quote": 42.6445,
-              "usd": 2601.88
-            },
-            "fdv": 42971248,
-            "marketCap": 42971248,
-            "pairCreatedAt": 1796248364000,
-            "info": {
-              "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
-              "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1076,50 +974,205 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05654",
-            "priceUsd": "0.05654",
+            "priceNative": "0.05487",
+            "priceUsd": "0.05487",
             "txns": {
               "m5": {
-                "buys": 2,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 9,
-                "sells": 0
+                "buys": 8,
+                "sells": 9
               },
               "h6": {
-                "buys": 39,
-                "sells": 24
+                "buys": 32,
+                "sells": 33
               },
               "h24": {
-                "buys": 195,
-                "sells": 147
+                "buys": 181,
+                "sells": 154
               }
             },
             "volume": {
-              "h24": 1902.91,
-              "h6": 223.63,
-              "h1": 29.03,
-              "m5": 3.68
+              "h24": 1754.77,
+              "h6": 197.14,
+              "h1": 57.9
             },
             "priceChange": {
-              "m5": 0.5,
-              "h1": 4.1,
-              "h6": 8.87,
-              "h24": 23.94
+              "h6": 1.51,
+              "h24": 14.71
             },
             "liquidity": {
-              "base": 142380,
-              "quote": 948.5016,
-              "usd": 8999.93
+              "base": 142820,
+              "quote": 924.2137,
+              "usd": 8762.11
             },
-            "fdv": 56548785,
-            "marketCap": 56548785,
+            "fdv": 54879299,
+            "marketCap": 54879299,
             "pairCreatedAt": 1788654599000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
+              "websites": [
+                {
+                  "url": "https://www.stonkfun.xyz/",
+                  "label": "Website"
+                }
+              ],
+              "socials": [
+                {
+                  "url": "https://x.com/LaunchOnSF",
+                  "type": "twitter"
+                },
+                {
+                  "url": "https://t.me/StonkFunXyz",
+                  "type": "telegram"
+                }
+              ]
+            }
+          },
+          {
+            "chainId": "solana",
+            "dexId": "meteora",
+            "url": "https://dexscreener.com/solana/31ytub4npc2hyussqa9cvkhtrdcfyqlrxfxxujfbkkg3",
+            "pairAddress": "31yTUB4NPC2HyuSSqa9CVkHtrdCFYqLrXfXXUjfbkKg3",
+            "labels": [
+              "DLMM Pro"
+            ],
+            "baseToken": {
+              "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+              "name": "STONK",
+              "symbol": "STONK"
+            },
+            "quoteToken": {
+              "address": "So11111111111111111111111111111111111111112",
+              "name": "Wrapped SOL",
+              "symbol": "SOL"
+            },
+            "priceNative": "0.0009249",
+            "priceUsd": "0.05462",
+            "txns": {
+              "m5": {
+                "buys": 3,
+                "sells": 8
+              },
+              "h1": {
+                "buys": 86,
+                "sells": 95
+              },
+              "h6": {
+                "buys": 394,
+                "sells": 369
+              },
+              "h24": {
+                "buys": 2136,
+                "sells": 2202
+              }
+            },
+            "volume": {
+              "h24": 2608.38,
+              "h6": 632.1,
+              "h1": 133.54,
+              "m5": 6.63
+            },
+            "priceChange": {
+              "m5": -0.1,
+              "h1": -0.32,
+              "h6": 1.25,
+              "h24": 15.5
+            },
+            "liquidity": {
+              "base": 1047.7758,
+              "quote": 42.4154,
+              "usd": 2562.29
+            },
+            "fdv": 41468037,
+            "marketCap": 41468037,
+            "pairCreatedAt": 1796248364000,
+            "info": {
+              "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
+              "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
+              "websites": [
+                {
+                  "url": "https://www.stonkfun.xyz/",
+                  "label": "Website"
+                }
+              ],
+              "socials": [
+                {
+                  "url": "https://x.com/LaunchOnSF",
+                  "type": "twitter"
+                },
+                {
+                  "url": "https://t.me/StonkFunXyz",
+                  "type": "telegram"
+                }
+              ]
+            }
+          },
+          {
+            "chainId": "solana",
+            "dexId": "raydium",
+            "url": "https://dexscreener.com/solana/tqenc7anhbfjwqylqjofvjxrehikngyr5tbgv4ass6c",
+            "pairAddress": "tqeNC7ANhBfJWqyLQjoFvJXrEHiknGyr5tBGV4aSs6C",
+            "labels": [
+              "CLMM"
+            ],
+            "baseToken": {
+              "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+              "name": "STONK",
+              "symbol": "STONK"
+            },
+            "quoteToken": {
+              "address": "So11111111111111111111111111111111111111112",
+              "name": "Wrapped SOL",
+              "symbol": "SOL"
+            },
+            "priceNative": "0.0009254",
+            "priceUsd": "0.05457",
+            "txns": {
+              "m5": {
+                "buys": 0,
+                "sells": 0
+              },
+              "h1": {
+                "buys": 54,
+                "sells": 52
+              },
+              "h6": {
+                "buys": 175,
+                "sells": 199
+              },
+              "h24": {
+                "buys": 750,
+                "sells": 648
+              }
+            },
+            "volume": {
+              "h24": 5532.19,
+              "h6": 2019.94,
+              "h1": 333.2
+            },
+            "priceChange": {
+              "h1": -0.38,
+              "h6": 1.26,
+              "h24": 15.32
+            },
+            "liquidity": {
+              "base": 34796,
+              "quote": 23.9833,
+              "usd": 3313.36
+            },
+            "fdv": 54575656,
+            "marketCap": 54575656,
+            "pairCreatedAt": 1788750712000,
+            "info": {
+              "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
+              "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1172,15 +1225,15 @@
                 "sells": 0
               },
               "h24": {
-                "buys": 1069,
-                "sells": 789
+                "buys": 968,
+                "sells": 647
               }
             },
             "volume": {
-              "h24": 40099.21
+              "h24": 36924.17
             },
             "priceChange": {
-              "h24": 5.01
+              "h24": 1.32
             },
             "liquidity": {
               "base": 34519,
@@ -1193,87 +1246,7 @@
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
-              "websites": [
-                {
-                  "url": "https://www.stonkfun.xyz/",
-                  "label": "Website"
-                }
-              ],
-              "socials": [
-                {
-                  "url": "https://x.com/LaunchOnSF",
-                  "type": "twitter"
-                },
-                {
-                  "url": "https://t.me/StonkFunXyz",
-                  "type": "telegram"
-                }
-              ]
-            }
-          },
-          {
-            "chainId": "solana",
-            "dexId": "raydium",
-            "url": "https://dexscreener.com/solana/tqenc7anhbfjwqylqjofvjxrehikngyr5tbgv4ass6c",
-            "pairAddress": "tqeNC7ANhBfJWqyLQjoFvJXrEHiknGyr5tBGV4aSs6C",
-            "labels": [
-              "CLMM"
-            ],
-            "baseToken": {
-              "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-              "name": "STONK",
-              "symbol": "STONK"
-            },
-            "quoteToken": {
-              "address": "So11111111111111111111111111111111111111112",
-              "name": "Wrapped SOL",
-              "symbol": "SOL"
-            },
-            "priceNative": "0.0009437",
-            "priceUsd": "0.05639",
-            "txns": {
-              "m5": {
-                "buys": 7,
-                "sells": 0
-              },
-              "h1": {
-                "buys": 53,
-                "sells": 5
-              },
-              "h6": {
-                "buys": 182,
-                "sells": 152
-              },
-              "h24": {
-                "buys": 757,
-                "sells": 604
-              }
-            },
-            "volume": {
-              "h24": 5451.34,
-              "h6": 1930.36,
-              "h1": 183.28,
-              "m5": 17.49
-            },
-            "priceChange": {
-              "m5": 0.45,
-              "h1": 3.59,
-              "h6": 8.36,
-              "h24": 24.21
-            },
-            "liquidity": {
-              "base": 33429,
-              "quote": 25.2521,
-              "usd": 3394.44
-            },
-            "fdv": 56398213,
-            "marketCap": 56398213,
-            "pairCreatedAt": 1788750712000,
-            "info": {
-              "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
-              "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1310,8 +1283,8 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05589",
-            "priceUsd": "0.05589",
+            "priceNative": "0.05476",
+            "priceUsd": "0.05476",
             "txns": {
               "m5": {
                 "buys": 0,
@@ -1319,39 +1292,38 @@
               },
               "h1": {
                 "buys": 1,
-                "sells": 0
+                "sells": 2
               },
               "h6": {
-                "buys": 8,
-                "sells": 6
+                "buys": 7,
+                "sells": 7
               },
               "h24": {
-                "buys": 40,
-                "sells": 15
+                "buys": 34,
+                "sells": 17
               }
             },
             "volume": {
-              "h24": 81.25,
-              "h6": 29.08,
-              "h1": 3.8
+              "h24": 78.3,
+              "h6": 28.58,
+              "h1": 7.56
             },
             "priceChange": {
-              "h1": 2.07,
-              "h6": 8.58,
-              "h24": 21.85
+              "h6": 2.36,
+              "h24": 14.76
             },
             "liquidity": {
-              "base": 122653,
-              "quote": 384.7234,
-              "usd": 7241.03
+              "base": 122721,
+              "quote": 380.9592,
+              "usd": 7101.85
             },
-            "fdv": 55899966,
-            "marketCap": 55899966,
+            "fdv": 54765242,
+            "marketCap": 54765242,
             "pairCreatedAt": 1788700786000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1388,50 +1360,128 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009501",
-            "priceUsd": "0.05678",
+            "priceNative": "0.0009291",
+            "priceUsd": "0.05479",
             "txns": {
               "m5": {
-                "buys": 5,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 20,
-                "sells": 1
+                "buys": 19,
+                "sells": 14
               },
               "h6": {
-                "buys": 74,
-                "sells": 58
+                "buys": 66,
+                "sells": 71
               },
               "h24": {
-                "buys": 268,
-                "sells": 188
+                "buys": 266,
+                "sells": 201
               }
             },
             "volume": {
-              "h24": 44.75,
-              "h6": 13.56,
-              "h1": 2.55,
-              "m5": 0.46
+              "h24": 45.45,
+              "h6": 14.67,
+              "h1": 4.21
             },
             "priceChange": {
-              "m5": 0.67,
-              "h1": 3.91,
-              "h6": 7.89,
-              "h24": 21.83
+              "h1": -0.65,
+              "h6": 0.87,
+              "h24": 13.45
             },
             "liquidity": {
-              "base": 2175.2459,
-              "quote": 2.06682,
-              "usd": 247.02
+              "base": 2199.868,
+              "quote": 2.04394,
+              "usd": 241.06
             },
-            "fdv": 56781334,
-            "marketCap": 56781334,
+            "fdv": 54790307,
+            "marketCap": 54790307,
             "pairCreatedAt": 1788910910000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
+              "websites": [
+                {
+                  "url": "https://www.stonkfun.xyz/",
+                  "label": "Website"
+                }
+              ],
+              "socials": [
+                {
+                  "url": "https://x.com/LaunchOnSF",
+                  "type": "twitter"
+                },
+                {
+                  "url": "https://t.me/StonkFunXyz",
+                  "type": "telegram"
+                }
+              ]
+            }
+          },
+          {
+            "chainId": "solana",
+            "dexId": "raydium",
+            "url": "https://dexscreener.com/solana/8w4xfa1dmhgzpnqrwgwhnmusxgxgqpeynketmtf5yblh",
+            "pairAddress": "8W4xfa1DmHgZPNQRWgwHnMusxGxgQPeYnkeTmTf5yBLH",
+            "labels": [
+              "CLMM"
+            ],
+            "baseToken": {
+              "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+              "name": "STONK",
+              "symbol": "STONK"
+            },
+            "quoteToken": {
+              "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
+              "name": "Raydium",
+              "symbol": "RAY"
+            },
+            "priceNative": "0.04594",
+            "priceUsd": "0.05472",
+            "txns": {
+              "m5": {
+                "buys": 2,
+                "sells": 0
+              },
+              "h1": {
+                "buys": 25,
+                "sells": 21
+              },
+              "h6": {
+                "buys": 79,
+                "sells": 112
+              },
+              "h24": {
+                "buys": 387,
+                "sells": 424
+              }
+            },
+            "volume": {
+              "h24": 310.01,
+              "h6": 57.95,
+              "h1": 22.34,
+              "m5": 0.15
+            },
+            "priceChange": {
+              "m5": 0.12,
+              "h1": 0.11,
+              "h6": 1.24,
+              "h24": 16.53
+            },
+            "liquidity": {
+              "base": 4917.9041,
+              "quote": 225.1867,
+              "usd": 537.34
+            },
+            "fdv": 54723198,
+            "marketCap": 54723198,
+            "pairCreatedAt": 1789139572000,
+            "info": {
+              "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
+              "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1505,87 +1555,7 @@
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
-              "websites": [
-                {
-                  "url": "https://www.stonkfun.xyz/",
-                  "label": "Website"
-                }
-              ],
-              "socials": [
-                {
-                  "url": "https://x.com/LaunchOnSF",
-                  "type": "twitter"
-                },
-                {
-                  "url": "https://t.me/StonkFunXyz",
-                  "type": "telegram"
-                }
-              ]
-            }
-          },
-          {
-            "chainId": "solana",
-            "dexId": "raydium",
-            "url": "https://dexscreener.com/solana/8w4xfa1dmhgzpnqrwgwhnmusxgxgqpeynketmtf5yblh",
-            "pairAddress": "8W4xfa1DmHgZPNQRWgwHnMusxGxgQPeYnkeTmTf5yBLH",
-            "labels": [
-              "CLMM"
-            ],
-            "baseToken": {
-              "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-              "name": "STONK",
-              "symbol": "STONK"
-            },
-            "quoteToken": {
-              "address": "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R",
-              "name": "Raydium",
-              "symbol": "RAY"
-            },
-            "priceNative": "0.04702",
-            "priceUsd": "0.05638",
-            "txns": {
-              "m5": {
-                "buys": 3,
-                "sells": 0
-              },
-              "h1": {
-                "buys": 28,
-                "sells": 9
-              },
-              "h6": {
-                "buys": 84,
-                "sells": 99
-              },
-              "h24": {
-                "buys": 386,
-                "sells": 405
-              }
-            },
-            "volume": {
-              "h24": 298.54,
-              "h6": 46.88,
-              "h1": 14.48,
-              "m5": 0.85
-            },
-            "priceChange": {
-              "m5": 0.57,
-              "h1": 3.84,
-              "h6": 8.23,
-              "h24": 23.46
-            },
-            "liquidity": {
-              "base": 4863.9255,
-              "quote": 227.6846,
-              "usd": 547.25
-            },
-            "fdv": 56383627,
-            "marketCap": 56383627,
-            "pairCreatedAt": 1789139572000,
-            "info": {
-              "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
-              "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1622,50 +1592,48 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05639",
-            "priceUsd": "0.05639",
+            "priceNative": "0.05467",
+            "priceUsd": "0.05467",
             "txns": {
               "m5": {
-                "buys": 3,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 19,
-                "sells": 1
+                "buys": 21,
+                "sells": 19
               },
               "h6": {
-                "buys": 85,
-                "sells": 65
+                "buys": 75,
+                "sells": 83
               },
               "h24": {
-                "buys": 224,
-                "sells": 194
+                "buys": 227,
+                "sells": 213
               }
             },
             "volume": {
-              "h24": 41.76,
-              "h6": 18.46,
-              "h1": 2.5,
-              "m5": 0.35
+              "h24": 44.91,
+              "h6": 19.26,
+              "h1": 5.23
             },
             "priceChange": {
-              "m5": 0.49,
-              "h1": 3.26,
-              "h6": 7.99,
-              "h24": 14.76
+              "h1": -0.23,
+              "h6": 1.42,
+              "h24": 11.24
             },
             "liquidity": {
-              "base": 2005.7121,
-              "quote": 26.8179,
-              "usd": 139.93
+              "base": 2046.2041,
+              "quote": 24.58,
+              "usd": 136.44
             },
-            "fdv": 56398921,
-            "marketCap": 56398921,
+            "fdv": 54670575,
+            "marketCap": 54670575,
             "pairCreatedAt": 1788731523000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1702,50 +1670,48 @@
               "name": "Pump",
               "symbol": "PUMP"
             },
-            "priceNative": "23.4845",
-            "priceUsd": "0.05642",
+            "priceNative": "22.8232",
+            "priceUsd": "0.05419",
             "txns": {
               "m5": {
-                "buys": 4,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 32,
-                "sells": 0
+                "buys": 35,
+                "sells": 10
               },
               "h6": {
-                "buys": 69,
-                "sells": 53
+                "buys": 62,
+                "sells": 63
               },
               "h24": {
-                "buys": 205,
-                "sells": 158
+                "buys": 201,
+                "sells": 168
               }
             },
             "volume": {
-              "h24": 332.28,
-              "h6": 110.8,
-              "h1": 27.38,
-              "m5": 2.85
+              "h24": 376.35,
+              "h6": 149.67,
+              "h1": 77.06
             },
             "priceChange": {
-              "m5": 0.51,
-              "h1": 3.11,
-              "h6": 8.72,
-              "h24": 22.03
+              "h1": -0.96,
+              "h6": 0.1,
+              "h24": 13.82
             },
             "liquidity": {
-              "base": 24363,
-              "quote": 566205,
-              "usd": 2735.22
+              "base": 24478,
+              "quote": 563605,
+              "usd": 2665.12
             },
-            "fdv": 56427300,
-            "marketCap": 56427300,
+            "fdv": 54199307,
+            "marketCap": 54199307,
             "pairCreatedAt": 1793281262000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1782,50 +1748,48 @@
               "name": "Collector Crypt",
               "symbol": "CARDS"
             },
-            "priceNative": "0.4349",
-            "priceUsd": "0.05640",
+            "priceNative": "0.4199",
+            "priceUsd": "0.05421",
             "txns": {
               "m5": {
-                "buys": 6,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 23,
-                "sells": 0
+                "buys": 25,
+                "sells": 14
               },
               "h6": {
-                "buys": 63,
-                "sells": 44
+                "buys": 54,
+                "sells": 58
               },
               "h24": {
-                "buys": 220,
-                "sells": 90
+                "buys": 207,
+                "sells": 104
               }
             },
             "volume": {
-              "h24": 298.32,
-              "h6": 97.11,
-              "h1": 23.12,
-              "m5": 6.07
+              "h24": 302.5,
+              "h6": 106.95,
+              "h1": 43.56
             },
             "priceChange": {
-              "m5": 0.25,
-              "h1": 3.66,
-              "h6": 8.22,
-              "h24": 25.11
+              "h1": -0.37,
+              "h6": 0.41,
+              "h24": 14.43
             },
             "liquidity": {
-              "base": 22881,
-              "quote": 9843.644,
-              "usd": 2566.99
+              "base": 23059,
+              "quote": 9768.5706,
+              "usd": 2511.14
             },
-            "fdv": 56404119,
-            "marketCap": 56404119,
+            "fdv": 54213946,
+            "marketCap": 54213946,
             "pairCreatedAt": 1792807230000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1862,49 +1826,48 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009405",
-            "priceUsd": "0.05620",
+            "priceNative": "0.0009195",
+            "priceUsd": "0.05437",
             "txns": {
               "m5": {
-                "buys": 3,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 10,
-                "sells": 0
+                "buys": 8,
+                "sells": 5
               },
               "h6": {
-                "buys": 31,
-                "sells": 15
+                "buys": 29,
+                "sells": 20
               },
               "h24": {
-                "buys": 92,
-                "sells": 42
+                "buys": 90,
+                "sells": 47
               }
             },
             "volume": {
-              "h24": 266.16,
-              "h6": 73.65,
-              "h1": 12.78
+              "h24": 269.32,
+              "h6": 72.92,
+              "h1": 21.09
             },
             "priceChange": {
-              "m5": -0.02,
-              "h1": 3.41,
-              "h6": 7.63,
-              "h24": 22.62
+              "h1": -0.41,
+              "h6": 1.41,
+              "h24": 14.66
             },
             "liquidity": {
-              "base": 37358,
-              "quote": 13.2202,
-              "usd": 2889.91
+              "base": 37510,
+              "quote": 13.07947,
+              "usd": 2813.35
             },
-            "fdv": 56208494,
-            "marketCap": 56208494,
+            "fdv": 54379765,
+            "marketCap": 54379765,
             "pairCreatedAt": 1789004171000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -1941,50 +1904,50 @@
               "name": "Tytron",
               "symbol": "TYTR"
             },
-            "priceNative": "15709.7157",
-            "priceUsd": "0.05636",
+            "priceNative": "15391.1303",
+            "priceUsd": "0.05448",
             "txns": {
               "m5": {
-                "buys": 5,
+                "buys": 1,
                 "sells": 0
               },
               "h1": {
-                "buys": 23,
-                "sells": 0
+                "buys": 24,
+                "sells": 22
               },
               "h6": {
-                "buys": 94,
-                "sells": 40
+                "buys": 79,
+                "sells": 62
               },
               "h24": {
-                "buys": 274,
-                "sells": 148
+                "buys": 267,
+                "sells": 170
               }
             },
             "volume": {
-              "h24": 132.72,
-              "h6": 38.91,
-              "h1": 7.2,
-              "m5": 1.07
+              "h24": 135.45,
+              "h6": 41.5,
+              "h1": 13.07,
+              "m5": 0.14
             },
             "priceChange": {
-              "m5": 0.5,
-              "h1": 3.07,
-              "h6": 7.98,
-              "h24": 24
+              "m5": 0.1,
+              "h1": -0.37,
+              "h6": 2.43,
+              "h24": 16.07
             },
             "liquidity": {
-              "base": 2333.5051,
-              "quote": 123696351,
-              "usd": 575.37
+              "base": 2414.4467,
+              "quote": 122437336,
+              "usd": 564.97
             },
-            "fdv": 42789145,
-            "marketCap": 42789145,
+            "fdv": 41359099,
+            "marketCap": 41359099,
             "pairCreatedAt": 1791161333000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -2021,50 +1984,48 @@
               "name": "Wrapped SOL",
               "symbol": "SOL"
             },
-            "priceNative": "0.0009422",
-            "priceUsd": "0.05630",
+            "priceNative": "0.0009199",
+            "priceUsd": "0.05440",
             "txns": {
               "m5": {
-                "buys": 7,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
                 "buys": 10,
-                "sells": 0
+                "sells": 3
               },
               "h6": {
-                "buys": 33,
-                "sells": 5
+                "buys": 31,
+                "sells": 8
               },
               "h24": {
-                "buys": 116,
-                "sells": 24
+                "buys": 114,
+                "sells": 27
               }
             },
             "volume": {
-              "h24": 0.79,
+              "h24": 0.77,
               "h6": 0.24,
-              "h1": 0.05,
-              "m5": 0.02
+              "h1": 0.06
             },
             "priceChange": {
-              "m5": 0.73,
-              "h1": 3.55,
-              "h6": 8.46,
-              "h24": 21.98
+              "h1": 0.06,
+              "h6": 1.03,
+              "h24": 14.91
             },
             "liquidity": {
-              "base": 9484.6987,
-              "quote": 0.111,
-              "usd": 540.68
+              "base": 9485.01178,
+              "quote": 0.1107,
+              "usd": 522.61
             },
-            "fdv": 56306242,
-            "marketCap": 56306242,
+            "fdv": 54408085,
+            "marketCap": 54408085,
             "pairCreatedAt": 1785711132000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -2101,50 +2062,48 @@
               "name": "USD Coin",
               "symbol": "USDC"
             },
-            "priceNative": "0.05608",
-            "priceUsd": "0.05608",
+            "priceNative": "0.05432",
+            "priceUsd": "0.05432",
             "txns": {
               "m5": {
-                "buys": 1,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 5,
-                "sells": 0
+                "buys": 3,
+                "sells": 7
               },
               "h6": {
-                "buys": 21,
-                "sells": 13
+                "buys": 16,
+                "sells": 20
               },
               "h24": {
-                "buys": 60,
-                "sells": 30
+                "buys": 55,
+                "sells": 37
               }
             },
             "volume": {
-              "h24": 2.46,
-              "h6": 0.87,
-              "h1": 0.14,
-              "m5": 0.04
+              "h24": 2.45,
+              "h6": 0.89,
+              "h1": 0.26
             },
             "priceChange": {
-              "m5": 0.84,
-              "h1": 2.87,
-              "h6": 7.34,
-              "h24": 23.27
+              "h1": -0.96,
+              "h6": 1.24,
+              "h24": 13.88
             },
             "liquidity": {
-              "base": 26278,
-              "quote": 55.796,
-              "usd": 1529.56
+              "base": 26281,
+              "quote": 55.6544,
+              "usd": 1483.36
             },
-            "fdv": 56082676,
-            "marketCap": 56082676,
+            "fdv": 54324587,
+            "marketCap": 54324587,
             "pairCreatedAt": 1789337625000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -2181,50 +2140,48 @@
               "name": "Pump",
               "symbol": "PUMP"
             },
-            "priceNative": "23.5860",
-            "priceUsd": "0.05668",
+            "priceNative": "22.8524",
+            "priceUsd": "0.05438",
             "txns": {
               "m5": {
-                "buys": 3,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
                 "buys": 20,
-                "sells": 0
+                "sells": 3
               },
               "h6": {
-                "buys": 35,
-                "sells": 32
+                "buys": 31,
+                "sells": 35
               },
               "h24": {
-                "buys": 81,
-                "sells": 93
+                "buys": 76,
+                "sells": 96
               }
             },
             "volume": {
-              "h24": 8.07,
-              "h6": 3.28,
-              "h1": 0.83,
-              "m5": 0.17
+              "h24": 7.96,
+              "h6": 3.14,
+              "h1": 0.94
             },
             "priceChange": {
-              "m5": 0.89,
-              "h1": 5.24,
-              "h6": 9.46,
-              "h24": 23.28
+              "h1": 0.96,
+              "h6": 0.72,
+              "h24": 14.38
             },
             "liquidity": {
-              "base": 784.8674,
-              "quote": 17998,
-              "usd": 87.74
+              "base": 786.8378,
+              "quote": 17953,
+              "usd": 85.51
             },
-            "fdv": 56684158,
-            "marketCap": 56684158,
+            "fdv": 54381783,
+            "marketCap": 54381783,
             "pairCreatedAt": 1789126906000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -2300,7 +2257,7 @@
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -2321,11 +2278,11 @@
           },
           {
             "chainId": "solana",
-            "dexId": "orca",
-            "url": "https://dexscreener.com/solana/jdgdtyf7bbiryfqjelqdj8gahmpvvd6tbwszwhj9trfs",
-            "pairAddress": "JDgdTyf7bBiryFqJeLqDJ8gAHMPvvd6tBWSzWHJ9Trfs",
+            "dexId": "meteora",
+            "url": "https://dexscreener.com/solana/afoa6wekkennzaxwe3dbglsd1m8cfhwtctkibtngdz7m",
+            "pairAddress": "AfoA6WEkkEnNzaxWe3dbGLSD1M8cFhWTCTkiBTNGdz7m",
             "labels": [
-              "wp"
+              "DLMM Pro"
             ],
             "baseToken": {
               "address": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
@@ -2333,54 +2290,48 @@
               "symbol": "STONK"
             },
             "quoteToken": {
-              "address": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-              "name": "Zcash",
-              "symbol": "ZEC"
+              "address": "So11111111111111111111111111111111111111112",
+              "name": "Wrapped SOL",
+              "symbol": "SOL"
             },
-            "priceNative": "0.00007548",
-            "priceUsd": "0.05637",
+            "priceNative": "0.0008084",
+            "priceUsd": "0.04765",
             "txns": {
               "m5": {
-                "buys": 3,
+                "buys": 0,
                 "sells": 0
               },
               "h1": {
-                "buys": 12,
+                "buys": 0,
                 "sells": 0
               },
               "h6": {
-                "buys": 62,
-                "sells": 20
+                "buys": 0,
+                "sells": 0
               },
               "h24": {
-                "buys": 161,
-                "sells": 86
+                "buys": 127,
+                "sells": 68
               }
             },
             "volume": {
-              "h24": 260.43,
-              "h6": 218.84,
-              "h1": 3.08,
-              "m5": 0.96
+              "h24": 7671.33
             },
             "priceChange": {
-              "m5": 0.66,
-              "h1": 3.62,
-              "h6": 7.85,
-              "h24": 23.03
+              "h24": 0.04
             },
             "liquidity": {
-              "base": 1810.4753,
-              "quote": 0.09458,
-              "usd": 172.71
+              "base": 3164.269,
+              "quote": 5.8853,
+              "usd": 497.73
             },
-            "fdv": 56376560,
-            "marketCap": 56376560,
-            "pairCreatedAt": 1788584581000,
+            "fdv": 36174814,
+            "marketCap": 36174814,
+            "pairCreatedAt": 1796604618000,
             "info": {
               "imageUrl": "https://cdn.dexscreener.com/cms/images/bJ1wrZe7IYIknT9a?width=800&height=800&quality=95&format=auto",
               "header": "https://cdn.dexscreener.com/cms/images/xs4xvIESQllaMzR-?width=1500&height=500&quality=95&format=auto",
-              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796740500000",
+              "openGraph": "https://cdn.dexscreener.com/token-images/og/solana/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx?timestamp=1796742600000",
               "websites": [
                 {
                   "url": "https://www.stonkfun.xyz/",
@@ -2404,33 +2355,33 @@
     },
     "revenue": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:53+00:00",
-      "sourceAsOf": "2026-12-08T14:39:05.601Z",
+      "fetchedAt": "2026-12-08T15:15:04+00:00",
+      "sourceAsOf": "2026-12-08T15:13:34.777Z",
       "url": "https://www.stonkfun.xyz/api/v2/revenue/summary",
       "data": {
         "totals": {
-          "totalRevenueUsd": 38328816.111476116,
-          "platformPairExcludedUsd": 2927337.989962705,
-          "stonkQuoteRevenueUsd": 2772835.7487810617,
-          "totalBuybackUsd": 22915107.148616567,
-          "buybackCount": 337681,
-          "lastBuybackAt": "2026-12-08T14:37:36.894Z",
-          "buybackBoughtTokens": 231171997.43492484,
-          "buybackBoughtUsd": 22723546.11017108,
-          "buybackBurnTokens": 218835734.30737537,
-          "buybackBurnUsd": 22729693.73918647,
-          "quoteRevenueBurnTokens": 11332652.835946828,
-          "quoteRevenueBurnUsd": 1671735.2308630855,
-          "stonkBurnedTokens": 240862352.07399112,
-          "stonkBurnedUsd": 24403552.822947316,
-          "feeBurnUsd": 1696575.519053787,
-          "feeIncomeUsd": 42952729.62049261,
-          "estimatedVolumeUsd": 4295272962.049261
+          "totalRevenueUsd": 38329380.593070395,
+          "platformPairExcludedUsd": 2927382.55507006,
+          "stonkQuoteRevenueUsd": 2772873.969986501,
+          "totalBuybackUsd": 22915350.61540843,
+          "buybackCount": 337705,
+          "lastBuybackAt": "2026-12-08T15:12:22.211Z",
+          "buybackBoughtTokens": 231176424.69286498,
+          "buybackBoughtUsd": 22723788.857101005,
+          "buybackBurnTokens": 218840161.5653154,
+          "buybackBurnUsd": 22729936.48611638,
+          "quoteRevenueBurnTokens": 11333122.259328086,
+          "quoteRevenueBurnUsd": 1671761.2440663362,
+          "stonkBurnedTokens": 240867248.75531247,
+          "stonkBurnedUsd": 24403821.5830805,
+          "feeBurnUsd": 1696597.2022147812,
+          "feeIncomeUsd": 42953360.35035524,
+          "estimatedVolumeUsd": 4295336035.035523
         },
         "coverage": {
-          "revenueRows": 956698,
-          "revenueRowsUnpriced": 2859,
-          "buybackRows": 337681,
+          "revenueRows": 956772,
+          "revenueRowsUnpriced": 2860,
+          "buybackRows": 337705,
           "buybackRowsUnpriced": 673
         },
         "config": {
@@ -2442,521 +2393,53 @@
           "buybackEpoch": "2026-08-15T22:35:03.000Z",
           "buybackEpochInvalid": false
         },
-        "generatedAt": "2026-12-08T14:39:05.601Z"
+        "generatedAt": "2026-12-08T15:13:34.777Z"
       }
     },
-    "buybacks": {
+    "platformToken": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:53+00:00",
-      "sourceAsOf": null,
-      "url": "https://www.stonkfun.xyz/api/v2/revenue/buybacks?limit=12&order=desc",
+      "fetchedAt": "2026-12-08T15:15:04+00:00",
+      "sourceAsOf": "2026-12-08T15:14:36.766Z",
+      "url": "https://www.stonkfun.xyz/api/v2/revenue/platform-token",
       "data": {
-        "rows": [
-          {
-            "signature": "5n4b7LswwiqH8VwCKPe1g1VmjzxNJDtV5n5i6o72nf2HUWjuDR7WyyKv3NJctEvsF1BAYxjSiBy8fmXTHbPGsWTD",
-            "quoteMint": "FgLfLhT3QoPWynZ53L3KUUsPhspWbdPUfMtmPfezXci6",
-            "quoteSymbol": "XZEC",
-            "spentTokens": 52.07608,
-            "spentValueUsd": 5.503284253488337,
-            "boughtTokens": 94.474325158,
-            "boughtValueUsd": 5.3319088632245775,
-            "burnSignature": "2Lm2Vz2eFBAr6GRZnFkFRC3UbndNTGJs8Go8LaZCZABm9iwpkBhQbzkHyLePwG6FybgRKhm4cMzdcgKoDZ5LSNLr",
-            "createdAt": "2026-12-08T14:37:36.894Z"
-          },
-          {
-            "signature": "5vcokr8zJFV8fjBT64yYKBcjARQ11krkW6Eva4JYwmp3hQ6HrojFsSW1hcft2ahzAE38xRMUnrnNN1EpAnyQq6tP",
-            "quoteMint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
-            "quoteSymbol": "SPCXX",
-            "spentTokens": 0.13186006,
-            "spentValueUsd": 17.093088962151086,
-            "boughtTokens": 303.478000054,
-            "boughtValueUsd": 17.127585040437523,
-            "burnSignature": "2Lm2Vz2eFBAr6GRZnFkFRC3UbndNTGJs8Go8LaZCZABm9iwpkBhQbzkHyLePwG6FybgRKhm4cMzdcgKoDZ5LSNLr",
-            "createdAt": "2026-12-08T14:37:36.885Z"
-          },
-          {
-            "signature": "56oQZTKxcXEmkhkUeRMuC5UABz3k8PX71vSi247xeYWAQjTZpRJgx38bJBjqGevA6wPkUhoTKka77NFTEcpfY6Li",
-            "quoteMint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
-            "quoteSymbol": "QTC",
-            "spentTokens": 0.167921297,
-            "spentValueUsd": 5.444063645094118,
-            "boughtTokens": 96.680147228,
-            "boughtValueUsd": 5.456400276378995,
-            "burnSignature": "2Lm2Vz2eFBAr6GRZnFkFRC3UbndNTGJs8Go8LaZCZABm9iwpkBhQbzkHyLePwG6FybgRKhm4cMzdcgKoDZ5LSNLr",
-            "createdAt": "2026-12-08T14:37:36.875Z"
-          },
-          {
-            "signature": "2NRN9fsKn6uwf7AAE6vaCWaTmsa7wt6kSxYroWVx9XrvSN1Be6nqKmXEevJJWS4Boj8LKqjxvJwiZqHBgq3jXKBg",
-            "quoteMint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-            "quoteSymbol": "ZEC",
-            "spentTokens": 0.00809473,
-            "spentValueUsd": 6.080377434594224,
-            "boughtTokens": 107.580369323,
-            "boughtValueUsd": 6.0715831919727075,
-            "burnSignature": "2Lm2Vz2eFBAr6GRZnFkFRC3UbndNTGJs8Go8LaZCZABm9iwpkBhQbzkHyLePwG6FybgRKhm4cMzdcgKoDZ5LSNLr",
-            "createdAt": "2026-12-08T14:37:36.865Z"
-          },
-          {
-            "signature": "454xBPxTksEkRaVegcGKLugoAnLjWmWPeKeXN2s1zYqCPjLrgV85nJPW9CKH6i1hCizvds5ViQD4UH6PBDG8aasV",
-            "quoteMint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
-            "quoteSymbol": "METAX",
-            "spentTokens": 0.01554227,
-            "spentValueUsd": 10.224146939762187,
-            "boughtTokens": 182.715022904,
-            "boughtValueUsd": 10.159848082152937,
-            "burnSignature": "4Qscb8njL2mj4YsMjfkP1g55YEWwUiLVTu1YEcuv3L2ujWZWaYbWFQtYrsQT5JrbHVoZmj3X6pJ4myhPsVsrChsF",
-            "createdAt": "2026-12-08T14:32:20.545Z"
-          },
-          {
-            "signature": "52tnMkViRoGnniyczNPEiYh8n92TtZ8XsEEwU5DAWn4EaM9ExcXL7rsssb8L7tRtkkKdVUmsUBPsuYXJf9s5gxxz",
-            "quoteMint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-            "quoteSymbol": "NVDAX",
-            "spentTokens": 0.29722329,
-            "spentValueUsd": 39.20183318810283,
-            "boughtTokens": 699.022171333,
-            "boughtValueUsd": 38.869048389805315,
-            "burnSignature": "4Qscb8njL2mj4YsMjfkP1g55YEWwUiLVTu1YEcuv3L2ujWZWaYbWFQtYrsQT5JrbHVoZmj3X6pJ4myhPsVsrChsF",
-            "createdAt": "2026-12-08T14:32:20.535Z"
-          },
-          {
-            "signature": "489BTkTDD7DM3ksiBi486pEHaxweMXbEKcxSDn6sgbrQjSwoERw2MN3rgLtEF4iq6vXs5mHXHcC9SegscrUQeJHp",
-            "quoteMint": "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr",
-            "quoteSymbol": "POPCAT",
-            "spentTokens": 221.790608195,
-            "spentValueUsd": 5.409647089561516,
-            "boughtTokens": 96.258480662,
-            "boughtValueUsd": 5.352441876980256,
-            "burnSignature": "4Qscb8njL2mj4YsMjfkP1g55YEWwUiLVTu1YEcuv3L2ujWZWaYbWFQtYrsQT5JrbHVoZmj3X6pJ4myhPsVsrChsF",
-            "createdAt": "2026-12-08T14:32:20.522Z"
-          },
-          {
-            "signature": "UPgE8cztoEJph2cLqp6kTm5mQfU7odVqhYRRRX4sGxvD3oe1crcZoR4nxjNpaTysNk9rdVB1Y3KhxdJ6ozVKUmT",
-            "quoteMint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
-            "quoteSymbol": "SPCXX",
-            "spentTokens": 0.09548562,
-            "spentValueUsd": 12.362410388967334,
-            "boughtTokens": 220.88558992,
-            "boughtValueUsd": 12.327133514809567,
-            "burnSignature": "3Cq3gvnnRv51YRp1qRrnA2N3HhYtjHV9XhrnjswuKPb3dx59D8KwyPfvQL8mPnCVEwWoCeDxR6Ss4AuoCCm3Mw7Q",
-            "createdAt": "2026-12-08T14:27:19.556Z"
-          },
-          {
-            "signature": "zBzP6hBYuLBXpnDtJZFkCY4exq7ZFKv3EFSAEHiwwVuSYa8sTJbapm2487X4LcErTtgz5RYZ6pj3FrLytYDpReK",
-            "quoteMint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
-            "quoteSymbol": "METAX",
-            "spentTokens": 0.01910102,
-            "spentValueUsd": 12.764671977514505,
-            "boughtTokens": 228.492510858,
-            "boughtValueUsd": 12.751658854254702,
-            "burnSignature": "3Cq3gvnnRv51YRp1qRrnA2N3HhYtjHV9XhrnjswuKPb3dx59D8KwyPfvQL8mPnCVEwWoCeDxR6Ss4AuoCCm3Mw7Q",
-            "createdAt": "2026-12-08T14:27:19.547Z"
-          },
-          {
-            "signature": "3D3eyXxC2X7RNLdoepyDeYyEYWNJiuNQ5igtpocYAseqjFAb74UzDWgknGJdcGsCSnhc82hKaPkZE26FPsEYYP7m",
-            "quoteMint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-            "quoteSymbol": "NVDAX",
-            "spentTokens": 0.05316898,
-            "spentValueUsd": 7.0267347466436645,
-            "boughtTokens": 125.9899404,
-            "boughtValueUsd": 7.031218366921071,
-            "burnSignature": "3Cq3gvnnRv51YRp1qRrnA2N3HhYtjHV9XhrnjswuKPb3dx59D8KwyPfvQL8mPnCVEwWoCeDxR6Ss4AuoCCm3Mw7Q",
-            "createdAt": "2026-12-08T14:27:19.537Z"
-          },
-          {
-            "signature": "kN5x3nrxw26Dt9HoqeHn5yJiMmw1PhM4Jw2CeLu2KAp3djoHZUqugKDirvHAppQcxGrq9qp2PEe2xgFAQYCifXj",
-            "quoteMint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-            "quoteSymbol": "WBTC",
-            "spentTokens": 0.0001816,
-            "spentValueUsd": 8.642988902516146,
-            "boughtTokens": 154.756601945,
-            "boughtValueUsd": 8.636621769510555,
-            "burnSignature": "3Cq3gvnnRv51YRp1qRrnA2N3HhYtjHV9XhrnjswuKPb3dx59D8KwyPfvQL8mPnCVEwWoCeDxR6Ss4AuoCCm3Mw7Q",
-            "createdAt": "2026-12-08T14:27:19.518Z"
-          },
-          {
-            "signature": "8xv4k744wJh4nVKVQXrDYQwNeqjNs23CZVMYK26ksnvWqvz1Hc9jkXTpNS1oTUQ26CLWfAQEdNqF9ympbWy4Fuq",
-            "quoteMint": "3ZLekZYq2qkZiSpnSvabjit34tUkjSwD1JFuW9as9wBG",
-            "quoteSymbol": "NEAR",
-            "spentTokens": 2.572673991,
-            "spentValueUsd": 7.597161135018713,
-            "boughtTokens": 136.481841143,
-            "boughtValueUsd": 7.616748012969658,
-            "burnSignature": "3Cq3gvnnRv51YRp1qRrnA2N3HhYtjHV9XhrnjswuKPb3dx59D8KwyPfvQL8mPnCVEwWoCeDxR6Ss4AuoCCm3Mw7Q",
-            "createdAt": "2026-12-08T14:27:19.503Z"
-          }
-        ],
-        "page": {
-          "limit": 12,
-          "order": "desc",
-          "nextCursor": "eyJrIjoiYnV5YmFja3MiLCJvIjoiZGVzYyIsInYiOnsiYXQiOiIyMDI2LTEyLTA4IDE0OjI3OjE5LjUwMzMwMiswMCIsImlkIjoiOHh2NGs3NDR3Smg0blZLVlFYckRZUXdOZXFqTnMyM0NaVk1ZSzI2a3NudldxdnoxSGM5amtYVHBOUzFvVFVRMjZDTFdmQVFFZE5xRjl5bXBiV3k0RnVxIn19"
-        }
-      }
-    },
-    "holders": {
-      "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:53+00:00",
-      "sourceAsOf": null,
-      "url": "https://api.rugcheck.xyz/v1/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/report",
-      "data": {
-        "supply": 759093103.2960888,
-        "totalHolders": 357926,
-        "rows": [
-          {
-            "owner": "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit",
-            "accounts": [
-              "FwF5ddHTvMKBiWHVNjPjwGaxU55c96HeQ7TuQ9BnThXV"
-            ],
-            "tokens": 44537558.04969603,
-            "isPool": false,
-            "label": null,
-            "share": 5.867206256559005
-          },
-          {
-            "owner": "4j9kCRiUzPJ954qh8MQV4idnJB2HQ4daaNn4R6SrTBpL",
-            "accounts": [
-              "5JZCv8LLDnoFVJxhcqSVoBmdy9cn3kLNVLnwHAyRch3p"
-            ],
-            "tokens": 19805962.400516324,
-            "isPool": false,
-            "label": null,
-            "share": 2.609161157507038
-          },
-          {
-            "owner": "BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA",
-            "accounts": [
-              "2bMaGxkXCzYBeWCg4m4grTGNRYeCiDmCVQnTQFrJ8uN2"
-            ],
-            "tokens": 18840197.014066003,
-            "isPool": false,
-            "label": null,
-            "share": 2.4819349474075345
-          },
-          {
-            "owner": "F5hkYsi8JxjyA2JHN5CA7MbnnhWubkXB2ZQB7Gkaxqs6",
-            "accounts": [
-              "3tXv7zJydwjR92mPBwCBXtdazUK8HHDc9CFFg5RgWLqd"
-            ],
-            "tokens": 14501435.56238041,
-            "isPool": false,
-            "label": null,
-            "share": 1.9103632346826949
-          },
-          {
-            "owner": "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU",
-            "accounts": [
-              "AGq6cYj6SYbEgLjtLRNtSyLqvNNTUy2qchLpC1DLiG7s"
-            ],
-            "tokens": 12464251.145347318,
-            "isPool": false,
-            "label": null,
-            "share": 1.6419924105785955
-          },
-          {
-            "owner": "7FDFjmRS6qtwbFHDhmPYNzJhuEdP9Rpfeeu3sKULEmsk",
-            "accounts": [
-              "F5JDuoBudSS7JCkrC56CEuGq31EGeTPCRMik5gkVqqbp"
-            ],
-            "tokens": 10213057.440330412,
-            "isPool": false,
-            "label": null,
-            "share": 1.3454288276344342
-          },
-          {
-            "owner": "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR",
-            "accounts": [
-              "8EiQw5zBbk2ZE7QB6poRU274sErgrxvYhui7qsrRGYsT"
-            ],
-            "tokens": 10133754.264503753,
-            "isPool": false,
-            "label": null,
-            "share": 1.3349817328732891
-          },
-          {
-            "owner": "4Hw4QR35CHmfU99MRTZPUwU6h1zzToaw5yBW2pu6BP5x",
-            "accounts": [
-              "BFfmoEpEjGpZ9fwTyFYFDv9we5EX6rb4k6vjHXMwWBpN"
-            ],
-            "tokens": 9319352.155834036,
-            "isPool": false,
-            "label": null,
-            "share": 1.227695537657779
-          },
-          {
-            "owner": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
-            "accounts": [
-              "EERy3mN8BosukCZPQvMNfLvfh7VRtm62Xje7QNWccYJn"
-            ],
-            "tokens": 9114350.142368099,
-            "isPool": true,
-            "label": "Orca AMM",
-            "share": 1.2006893624500488
-          },
-          {
-            "owner": "3cBB2ZyoNy8YEquSSzR2Rpggp9vcrfz4NcbCKHp7BzvT",
-            "accounts": [
-              "FJh6qqpXrDTotR1wo4h33wu1nyJCHRQu7ZvaewbrKoiS"
-            ],
-            "tokens": 8968182.46726833,
-            "isPool": false,
-            "label": null,
-            "share": 1.1814337962401742
-          },
-          {
-            "owner": "2pH2nqXnpX1t5hph5eKJ9cxbwxuY8XhoDEU6qrbQ7QWi",
-            "accounts": [
-              "9MPTvxqKr5UbQoqSvssSVmSPEQz9VAgvny31MYSkvp37"
-            ],
-            "tokens": 8479246.347044632,
-            "isPool": false,
-            "label": null,
-            "share": 1.1170232360466132
-          },
-          {
-            "owner": "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs",
-            "accounts": [
-              "BD6qEpg2Fk12PDkpvYEyPN8Qr1ynWYWbtdQBNiq43AP8"
-            ],
-            "tokens": 7919737.222953197,
-            "isPool": false,
-            "label": null,
-            "share": 1.0433156603010336
-          },
-          {
-            "owner": "EC2f5DnHzuNRit1ExqghSifDbp1wgrzktsRRZCtU92MJ",
-            "accounts": [
-              "7pCXfcEu5e39QrRfM8csFebpHbeuwAj4gbZQFKrgjbKh"
-            ],
-            "tokens": 7847828.862072491,
-            "isPool": false,
-            "label": null,
-            "share": 1.0338427299623876
-          },
-          {
-            "owner": "EiGkkAwcwP7xLMeptcHH79C5JL1eNgrLR3jn9cXkmjR9",
-            "accounts": [
-              "AVvR4oWs5eDiM6hYd4jFfcwUjchX6SyyGmtBa25Pa1fN"
-            ],
-            "tokens": 7789940.08055078,
-            "isPool": false,
-            "label": null,
-            "share": 1.0262166849791898
-          },
-          {
-            "owner": "9wgzGsq7cLEp2iTZATwrRumnszhF2LX92t2pf3dRtWV2",
-            "accounts": [
-              "GDJT2kRDywJNzuGR1HdaP8K5FU1oLAyRLLjdXeMoWP6A"
-            ],
-            "tokens": 7633971.860667256,
-            "isPool": false,
-            "label": null,
-            "share": 1.0056700327692978
-          },
-          {
-            "owner": "3sFmaNV2HrJn3TwMioN1S5EP6o68WkyYigpBD1PaYDNt",
-            "accounts": [
-              "CU27iPVuMKfSLTxDFU3iWxh41vMoniZDysc8RcosDyvT"
-            ],
-            "tokens": 7458732.265088613,
-            "isPool": false,
-            "label": null,
-            "share": 0.9825846437942527
-          },
-          {
-            "owner": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
-            "accounts": [
-              "64o3S5MH7iTZLYG5x79Q2aFNhbn4TERCoiVHXCAVNhhn"
-            ],
-            "tokens": 7352648.778276117,
-            "isPool": false,
-            "label": null,
-            "share": 0.9686096140710386
-          },
-          {
-            "owner": "CeTUL923tChZR8ov3FJgp4AsCFTbQarHMNBVHxHLwX6f",
-            "accounts": [
-              "DTabuu2G5H9AsKqzBKUSJCDCdjKeTKP94nZou8vtDgoi"
-            ],
-            "tokens": 5912181.003659172,
-            "isPool": false,
-            "label": null,
-            "share": 0.7788479407845562
-          },
-          {
-            "owner": "CMQgBRmmWBRitNDCCpj8ZTTwYMnhyRk5gTBfAHqW5Q9",
-            "accounts": [
-              "5vwhpgNNXeED6irNrwdujoCR6B34Lc24nk7HNiVZdPDD"
-            ],
-            "tokens": 5800609.484362523,
-            "isPool": false,
-            "label": null,
-            "share": 0.7641499388119142
-          },
-          {
-            "owner": "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ",
-            "accounts": [
-              "4isVvUkbADgXPPB9AhC3VfprPCu1pSQbZTTi7JnbHQ1R"
-            ],
-            "tokens": 5253945.52876658,
-            "isPool": false,
-            "label": null,
-            "share": 0.6921345360606244
-          }
-        ],
-        "sampleAccountCount": 20,
-        "topTenNonPoolShare": 20.717221137187156,
-        "samplePoolShare": 1.2006893624500488,
-        "sampleNonPoolShare": 29.012592918721452,
-        "mintAuthority": null,
-        "freezeAuthority": null,
-        "metadataMutable": false
-      }
-    },
-    "burns": {
-      "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:54+00:00",
-      "sourceAsOf": "2026-12-08T14:39:54.257Z",
-      "url": "https://www.stonkfun.xyz/api/public/v1/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/burns?limit=12",
-      "data": {
-        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-        "totals": {
-          "symbol": "STONK",
-          "amountRaw": "240862352073991232",
-          "amountTokens": 240862352.07399124,
-          "valueUsdAtBurn": 24403552.82294754,
-          "burnCount": 55374,
-          "lastBurnAt": "2026-12-08T14:37:36.906Z"
-        },
-        "burns": [
-          {
-            "signature": "2Lm2Vz2eFBAr6GRZnFkFRC3UbndNTGJs8Go8LaZCZABm9iwpkBhQbzkHyLePwG6FybgRKhm4cMzdcgKoDZ5LSNLr",
-            "symbol": "STONK",
-            "amountTokens": 602.212841763,
-            "valueUsdAtBurn": 33.98747737201381,
-            "source": "buyback",
-            "burnedAt": "2026-12-08T14:37:36.906Z"
-          },
-          {
-            "signature": "4zVTd74sZigsJJAE7Zy47KboJqyYQxMVPiThLUVUVhTcKLknEZQbDR8sNADVieDoBkLcGUJUFLueGJsyYcNksCai",
-            "symbol": "STONK",
-            "amountTokens": 74.742160344,
-            "valueUsdAtBurn": 4.217656832493948,
-            "source": "quote-revenue",
-            "burnedAt": "2026-12-08T14:36:30.900Z"
-          },
-          {
-            "signature": "4Qscb8njL2mj4YsMjfkP1g55YEWwUiLVTu1YEcuv3L2ujWZWaYbWFQtYrsQT5JrbHVoZmj3X6pJ4myhPsVsrChsF",
-            "symbol": "STONK",
-            "amountTokens": 977.995674899,
-            "valueUsdAtBurn": 54.38133834893851,
-            "source": "buyback",
-            "burnedAt": "2026-12-08T14:32:20.568Z"
-          },
-          {
-            "signature": "3kCGfwh6gDmdLSRwy3sSH8zLZD5WstWu1bDnsrqLm5xVdc9Bdwi1ksDRBw66iChNdFTeXSBBVM8vNAVjPoSDaSBt",
-            "symbol": "STONK",
-            "amountTokens": 102.802012294,
-            "valueUsdAtBurn": 5.7355819526189755,
-            "source": "quote-revenue",
-            "burnedAt": "2026-12-08T14:31:28.764Z"
-          },
-          {
-            "signature": "3Cq3gvnnRv51YRp1qRrnA2N3HhYtjHV9XhrnjswuKPb3dx59D8KwyPfvQL8mPnCVEwWoCeDxR6Ss4AuoCCm3Mw7Q",
-            "symbol": "STONK",
-            "amountTokens": 866.606484266,
-            "valueUsdAtBurn": 48.363380518465554,
-            "source": "buyback",
-            "burnedAt": "2026-12-08T14:27:19.571Z"
-          },
-          {
-            "signature": "LZG4o97yNrLdweg6Kf5ns76v4V8GXm6SBTzabjbtpc44KaH9wavzH3e8uz7yZYyUTexu1eRu2xW2GhGr2aYFuPx",
-            "symbol": "STONK",
-            "amountTokens": 30.938508413,
-            "valueUsdAtBurn": 1.7230495576934606,
-            "source": "quote-revenue",
-            "burnedAt": "2026-12-08T14:26:27.272Z"
-          },
-          {
-            "signature": "5fs3MBiRfU3X4BAPrGH3TLYDY8qM4kaHqqe5NRQoLgwLnmhuMdQitfohRTNv4BoU2WLdYee4W7rHRSqcUPQsyT1e",
-            "symbol": "STONK",
-            "amountTokens": 829.761112456,
-            "valueUsdAtBurn": 45.60916364159823,
-            "source": "buyback",
-            "burnedAt": "2026-12-08T14:22:39.991Z"
-          },
-          {
-            "signature": "42ELutKJagNRqRoM8mjnwgaLREhgfibjYHgiZt9grJrCfYnZzb9hN7wfH4GZS1n2srHxVDGtAS1W8ATmB8QC47q5",
-            "symbol": "STONK",
-            "amountTokens": 285.477176904,
-            "valueUsdAtBurn": 15.702602878268696,
-            "source": "quote-revenue",
-            "burnedAt": "2026-12-08T14:21:40.627Z"
-          },
-          {
-            "signature": "5z3CdYsTxArifYfXGdSbQwoGyZMF1TrzQEoP1VNRVvka6y2u1KG9C9hPZ6sFZzpJXmBHzSNV3QqSmqaJMAAKtnfV",
-            "symbol": "STONK",
-            "amountTokens": 732.577429329,
-            "valueUsdAtBurn": 40.275524596913556,
-            "source": "buyback",
-            "burnedAt": "2026-12-08T14:17:32.723Z"
-          },
-          {
-            "signature": "3AuvE5fHcgCmFZzocw9Mh2hQNtC5mjdA5bzm6uEMxNwupAmdJZZFLEhwGfjPZjyzKdhGq3UkXxGfpn2PyTKjoCNn",
-            "symbol": "STONK",
-            "amountTokens": 52.623595291,
-            "valueUsdAtBurn": 2.882788589216083,
-            "source": "quote-revenue",
-            "burnedAt": "2026-12-08T14:16:32.833Z"
-          },
-          {
-            "signature": "3Gx7VaJpEuDXA44Pwx3MGYRd8uHU5obp7r9hJzMnpEDqBtS9Hkg6rkQvMhVTqqMmNyrXZCkT7nWrKq3yTWNivNyd",
-            "symbol": "STONK",
-            "amountTokens": 345.625634228,
-            "valueUsdAtBurn": 18.989336532928995,
-            "source": "buyback",
-            "burnedAt": "2026-12-08T14:12:21.431Z"
-          },
-          {
-            "signature": "5XjSZJmqJ2sEu5QcKLDQXURe816megWx5U15HWeuGkxfT8ALjwzQyQzikdGQn75K5iAn2BCo8S6v9cucLRx5FYdx",
-            "symbol": "STONK",
-            "amountTokens": 7.230074765,
-            "valueUsdAtBurn": 0.3962022252734417,
-            "source": "quote-revenue",
-            "burnedAt": "2026-12-08T14:11:29.281Z"
-          }
-        ]
+        "platformTokenMint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "priceUsd": 0.05436061449288802,
+        "marketCapUsd": 41264464.1669823,
+        "supplyTokens": 759087522.3160129,
+        "generatedAt": "2026-12-08T15:14:36.766Z"
       }
     },
     "daily": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:57+00:00",
-      "sourceAsOf": "2026-12-08T14:39:57.423Z",
+      "fetchedAt": "2026-12-08T15:15:04+00:00",
+      "sourceAsOf": "2026-12-08T15:00:06.403Z",
       "url": "https://www.stonkfun.xyz/api/v2/revenue/daily?limit=100&order=desc",
       "data": {
         "network": "mainnet-beta",
         "days": [
           {
             "date": "2026-12-08",
-            "revenueUsd": 13663.697070235397,
-            "platformPairExcludedUsd": 13186.009615991938,
-            "stonkQuoteRevenueUsd": 12903.557658077698,
+            "revenueUsd": 13892.262209412665,
+            "platformPairExcludedUsd": 13210.773087641444,
+            "stonkQuoteRevenueUsd": 12921.977227812335,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 26849.706686227335,
-            "buybackUsd": 8212.03827605845,
-            "buybackCount": 576,
-            "boughtTokens": 154627.53442747402,
-            "burnUsd": 8199.211946194802,
-            "burnTokens": 154627.53442747402,
-            "quoteRevenueBurnUsd": 7746.5999128312915,
-            "quoteRevenueBurnTokens": 152516.7327802699,
-            "stonkBurnedTokens": 307144.26720774366
+            "feeIncomeUsd": 27103.03529705411,
+            "buybackUsd": 8380.198056818686,
+            "buybackCount": 591,
+            "boughtTokens": 157675.36989600904,
+            "burnUsd": 8366.94603763406,
+            "burnTokens": 157675.369896009,
+            "quoteRevenueBurnUsd": 7763.584415256924,
+            "quoteRevenueBurnTokens": 152820.5135846359,
+            "stonkBurnedTokens": 310495.8834806446
           },
           {
             "date": "2026-12-07",
-            "revenueUsd": 37001.28097888395,
-            "platformPairExcludedUsd": 2467.8342988657596,
-            "stonkQuoteRevenueUsd": 2152.7704076543146,
+            "revenueUsd": 37001.28097888392,
+            "platformPairExcludedUsd": 2467.834298865759,
+            "stonkQuoteRevenueUsd": 2152.770407654314,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 39469.11527774971,
+            "feeIncomeUsd": 39469.11527774968,
             "buybackUsd": 22235.514364596096,
             "buybackCount": 1280,
             "boughtTokens": 462974.42523648473,
@@ -2968,9 +2451,9 @@
           },
           {
             "date": "2026-12-06",
-            "revenueUsd": 31870.26450499442,
-            "platformPairExcludedUsd": 3175.091606990578,
-            "stonkQuoteRevenueUsd": 2807.2246717886787,
+            "revenueUsd": 31870.264504994422,
+            "platformPairExcludedUsd": 3175.0916069905775,
+            "stonkQuoteRevenueUsd": 2807.2246717886774,
             "feeBurnUsd": 0.29309609584480306,
             "feeIncomeUsd": 35045.649208080846,
             "buybackUsd": 19080.348679677332,
@@ -3000,11 +2483,11 @@
           },
           {
             "date": "2026-12-04",
-            "revenueUsd": 71909.06407420212,
-            "platformPairExcludedUsd": 7249.698019780757,
-            "stonkQuoteRevenueUsd": 6494.199659537475,
+            "revenueUsd": 71909.06407420238,
+            "platformPairExcludedUsd": 7249.698019780746,
+            "stonkQuoteRevenueUsd": 6494.199659537466,
             "feeBurnUsd": 5.8098275076193175,
-            "feeIncomeUsd": 79164.5719214905,
+            "feeIncomeUsd": 79164.57192149074,
             "buybackUsd": 43147.50611048778,
             "buybackCount": 1787,
             "boughtTokens": 934674.0716668379,
@@ -3016,11 +2499,11 @@
           },
           {
             "date": "2026-12-03",
-            "revenueUsd": 196180.76095404368,
-            "platformPairExcludedUsd": 36141.713722051005,
-            "stonkQuoteRevenueUsd": 33823.62748548356,
+            "revenueUsd": 196180.76095404322,
+            "platformPairExcludedUsd": 36141.71372205103,
+            "stonkQuoteRevenueUsd": 33823.627485483565,
             "feeBurnUsd": 5.0647795550081565,
-            "feeIncomeUsd": 232327.5394556497,
+            "feeIncomeUsd": 232327.53945564927,
             "buybackUsd": 117841.99528590075,
             "buybackCount": 3141,
             "boughtTokens": 1929252.850414458,
@@ -3032,11 +2515,11 @@
           },
           {
             "date": "2026-12-02",
-            "revenueUsd": 115408.38052042588,
-            "platformPairExcludedUsd": 39469.57299228356,
-            "stonkQuoteRevenueUsd": 37395.986580660756,
+            "revenueUsd": 115408.38052042558,
+            "platformPairExcludedUsd": 39469.5729922836,
+            "stonkQuoteRevenueUsd": 37395.98658066076,
             "feeBurnUsd": 14.63237975901946,
-            "feeIncomeUsd": 154892.58589246846,
+            "feeIncomeUsd": 154892.5858924682,
             "buybackUsd": 72427.0325437868,
             "buybackCount": 2133,
             "boughtTokens": 1363976.3205190962,
@@ -3048,11 +2531,11 @@
           },
           {
             "date": "2026-12-01",
-            "revenueUsd": 92178.44869352231,
-            "platformPairExcludedUsd": 48242.52275657261,
+            "revenueUsd": 92178.4486935224,
+            "platformPairExcludedUsd": 48242.5227565726,
             "stonkQuoteRevenueUsd": 47528.60379412518,
             "feeBurnUsd": 6.7293933581419,
-            "feeIncomeUsd": 140427.70084345306,
+            "feeIncomeUsd": 140427.70084345315,
             "buybackUsd": 51630.87582509443,
             "buybackCount": 1564,
             "boughtTokens": 1338486.2622269874,
@@ -3064,11 +2547,11 @@
           },
           {
             "date": "2026-11-30",
-            "revenueUsd": 20169.99092868503,
+            "revenueUsd": 20169.990928685,
             "platformPairExcludedUsd": 6988.611750417948,
             "stonkQuoteRevenueUsd": 6900.949141484288,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 27158.60267910298,
+            "feeIncomeUsd": 27158.60267910295,
             "buybackUsd": 12329.725676905973,
             "buybackCount": 721,
             "boughtTokens": 388690.2194953631,
@@ -3080,11 +2563,11 @@
           },
           {
             "date": "2026-11-29",
-            "revenueUsd": 15081.162461966027,
+            "revenueUsd": 15081.162461966023,
             "platformPairExcludedUsd": 1354.0620150165832,
-            "stonkQuoteRevenueUsd": 1276.1143106997697,
+            "stonkQuoteRevenueUsd": 1276.1143106997692,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 16435.22447698261,
+            "feeIncomeUsd": 16435.224476982607,
             "buybackUsd": 8963.532961128776,
             "buybackCount": 670,
             "boughtTokens": 279935.1394481166,
@@ -3096,11 +2579,11 @@
           },
           {
             "date": "2026-11-28",
-            "revenueUsd": 10553.910011461307,
+            "revenueUsd": 10553.910011461305,
             "platformPairExcludedUsd": 731.2699230522486,
-            "stonkQuoteRevenueUsd": 691.4618066782798,
+            "stonkQuoteRevenueUsd": 691.4618066782799,
             "feeBurnUsd": 3.4084153335904652,
-            "feeIncomeUsd": 11288.588349847145,
+            "feeIncomeUsd": 11288.588349847143,
             "buybackUsd": 6336.905026387783,
             "buybackCount": 570,
             "boughtTokens": 201873.38345172204,
@@ -3112,11 +2595,11 @@
           },
           {
             "date": "2026-11-27",
-            "revenueUsd": 16370.063770015771,
-            "platformPairExcludedUsd": 1036.3728489714915,
-            "stonkQuoteRevenueUsd": 904.2393722373048,
+            "revenueUsd": 16370.063770015782,
+            "platformPairExcludedUsd": 1036.3728489714917,
+            "stonkQuoteRevenueUsd": 904.2393722373047,
             "feeBurnUsd": 45.246470766429155,
-            "feeIncomeUsd": 17451.683089753693,
+            "feeIncomeUsd": 17451.683089753704,
             "buybackUsd": 9708.515615522292,
             "buybackCount": 943,
             "boughtTokens": 293446.1441946106,
@@ -3128,11 +2611,11 @@
           },
           {
             "date": "2026-11-26",
-            "revenueUsd": 15054.627909356172,
+            "revenueUsd": 15054.627909356179,
             "platformPairExcludedUsd": 881.3274924556248,
             "stonkQuoteRevenueUsd": 811.1537213638256,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 15935.955401811796,
+            "feeIncomeUsd": 15935.955401811803,
             "buybackUsd": 9167.640900993045,
             "buybackCount": 790,
             "boughtTokens": 291520.1939630619,
@@ -3144,11 +2627,11 @@
           },
           {
             "date": "2026-11-25",
-            "revenueUsd": 27318.217125075487,
+            "revenueUsd": 27318.21712507548,
             "platformPairExcludedUsd": 1117.5379342476285,
             "stonkQuoteRevenueUsd": 973.4121979979237,
             "feeBurnUsd": 0.60481998258128,
-            "feeIncomeUsd": 28436.3598793057,
+            "feeIncomeUsd": 28436.35987930569,
             "buybackUsd": 16260.496767074204,
             "buybackCount": 776,
             "boughtTokens": 539475.0696833923,
@@ -3160,11 +2643,11 @@
           },
           {
             "date": "2026-11-24",
-            "revenueUsd": 10980.125068520148,
+            "revenueUsd": 10980.125068520156,
             "platformPairExcludedUsd": 1213.502819378897,
             "stonkQuoteRevenueUsd": 1006.0522067700114,
             "feeBurnUsd": 6.874120844722141,
-            "feeIncomeUsd": 12200.502008743768,
+            "feeIncomeUsd": 12200.502008743775,
             "buybackUsd": 6405.440644761834,
             "buybackCount": 681,
             "boughtTokens": 191538.00164525112,
@@ -3176,11 +2659,11 @@
           },
           {
             "date": "2026-11-23",
-            "revenueUsd": 22722.970463027243,
-            "platformPairExcludedUsd": 2007.29099966086,
-            "stonkQuoteRevenueUsd": 1857.7513051026606,
+            "revenueUsd": 22722.97046302721,
+            "platformPairExcludedUsd": 2007.2909996608594,
+            "stonkQuoteRevenueUsd": 1857.75130510266,
             "feeBurnUsd": 103.27719981765864,
-            "feeIncomeUsd": 24833.53866250576,
+            "feeIncomeUsd": 24833.538662505725,
             "buybackUsd": 13735.643737077227,
             "buybackCount": 943,
             "boughtTokens": 361719.86450135673,
@@ -3192,11 +2675,11 @@
           },
           {
             "date": "2026-11-22",
-            "revenueUsd": 20814.608144242644,
-            "platformPairExcludedUsd": 1670.3678465590071,
+            "revenueUsd": 20814.608144242637,
+            "platformPairExcludedUsd": 1670.3678465590074,
             "stonkQuoteRevenueUsd": 1563.389580509761,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 22484.97599080165,
+            "feeIncomeUsd": 22484.975990801642,
             "buybackUsd": 12461.23897262221,
             "buybackCount": 816,
             "boughtTokens": 355424.0229234063,
@@ -3210,7 +2693,7 @@
             "date": "2026-11-21",
             "revenueUsd": 24599.397921181655,
             "platformPairExcludedUsd": 1515.5662323071147,
-            "stonkQuoteRevenueUsd": 1244.1965902615434,
+            "stonkQuoteRevenueUsd": 1244.1965902615436,
             "feeBurnUsd": 0,
             "feeIncomeUsd": 26114.96415348877,
             "buybackUsd": 15022.552055921684,
@@ -3224,11 +2707,11 @@
           },
           {
             "date": "2026-11-20",
-            "revenueUsd": 20377.416539415874,
+            "revenueUsd": 20377.416539415877,
             "platformPairExcludedUsd": 1699.4875083810227,
             "stonkQuoteRevenueUsd": 1356.3626925498436,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 22076.904047796896,
+            "feeIncomeUsd": 22076.9040477969,
             "buybackUsd": 11970.332030179896,
             "buybackCount": 889,
             "boughtTokens": 363306.12409510574,
@@ -3240,11 +2723,11 @@
           },
           {
             "date": "2026-11-19",
-            "revenueUsd": 27940.96307100261,
+            "revenueUsd": 27940.963071002603,
             "platformPairExcludedUsd": 2160.1682214018865,
             "stonkQuoteRevenueUsd": 2083.738575636515,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 30101.131292404498,
+            "feeIncomeUsd": 30101.13129240449,
             "buybackUsd": 16714.76197574736,
             "buybackCount": 1205,
             "boughtTokens": 414806.96289904334,
@@ -3257,8 +2740,8 @@
           {
             "date": "2026-11-18",
             "revenueUsd": 41610.95811753293,
-            "platformPairExcludedUsd": 3049.7635898941417,
-            "stonkQuoteRevenueUsd": 3017.3485694706155,
+            "platformPairExcludedUsd": 3049.763589894141,
+            "stonkQuoteRevenueUsd": 3017.348569470616,
             "feeBurnUsd": 5.541896076420626,
             "feeIncomeUsd": 44666.263603503496,
             "buybackUsd": 25040.29072940651,
@@ -3272,11 +2755,11 @@
           },
           {
             "date": "2026-11-17",
-            "revenueUsd": 45340.6313676072,
-            "platformPairExcludedUsd": 3247.9701820639243,
-            "stonkQuoteRevenueUsd": 3047.9714342340794,
+            "revenueUsd": 45340.631367607195,
+            "platformPairExcludedUsd": 3247.970182063924,
+            "stonkQuoteRevenueUsd": 3047.971434234079,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 48588.601549671126,
+            "feeIncomeUsd": 48588.60154967112,
             "buybackUsd": 27225.639866198773,
             "buybackCount": 1465,
             "boughtTokens": 621537.1114056797,
@@ -3288,11 +2771,11 @@
           },
           {
             "date": "2026-11-16",
-            "revenueUsd": 37652.964371810056,
+            "revenueUsd": 37652.96437181007,
             "platformPairExcludedUsd": 1357.3550191076906,
-            "stonkQuoteRevenueUsd": 1215.1408379975746,
+            "stonkQuoteRevenueUsd": 1215.1408379975744,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 39010.31939091775,
+            "feeIncomeUsd": 39010.319390917764,
             "buybackUsd": 22529.74268673647,
             "buybackCount": 1157,
             "boughtTokens": 543309.0489035993,
@@ -3304,11 +2787,11 @@
           },
           {
             "date": "2026-11-15",
-            "revenueUsd": 25887.6968400362,
-            "platformPairExcludedUsd": 1873.8233723446488,
+            "revenueUsd": 25887.696840036195,
+            "platformPairExcludedUsd": 1873.8233723446485,
             "stonkQuoteRevenueUsd": 1642.5634573839548,
             "feeBurnUsd": 5.836781614190686,
-            "feeIncomeUsd": 27767.35699399504,
+            "feeIncomeUsd": 27767.356993995036,
             "buybackUsd": 15549.097167986516,
             "buybackCount": 1010,
             "boughtTokens": 365515.0049942808,
@@ -3336,11 +2819,11 @@
           },
           {
             "date": "2026-11-13",
-            "revenueUsd": 36544.8400374636,
-            "platformPairExcludedUsd": 4677.475950626665,
-            "stonkQuoteRevenueUsd": 4432.687629251875,
+            "revenueUsd": 36544.84003746361,
+            "platformPairExcludedUsd": 4677.475950626663,
+            "stonkQuoteRevenueUsd": 4432.687629251874,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 41222.31598809026,
+            "feeIncomeUsd": 41222.315988090275,
             "buybackUsd": 22053.102427958383,
             "buybackCount": 1095,
             "boughtTokens": 475464.0862418049,
@@ -3352,11 +2835,11 @@
           },
           {
             "date": "2026-11-12",
-            "revenueUsd": 33712.412990910256,
-            "platformPairExcludedUsd": 4727.609168210977,
-            "stonkQuoteRevenueUsd": 3907.2378723070274,
+            "revenueUsd": 33712.41299091027,
+            "platformPairExcludedUsd": 4727.609168210979,
+            "stonkQuoteRevenueUsd": 3907.2378723070256,
             "feeBurnUsd": 26.14282153481456,
-            "feeIncomeUsd": 38466.164980656045,
+            "feeIncomeUsd": 38466.16498065606,
             "buybackUsd": 20284.718262850412,
             "buybackCount": 1012,
             "boughtTokens": 466711.6588064211,
@@ -3368,11 +2851,11 @@
           },
           {
             "date": "2026-11-11",
-            "revenueUsd": 44574.63109888106,
-            "platformPairExcludedUsd": 6447.326486190214,
+            "revenueUsd": 44574.63109888105,
+            "platformPairExcludedUsd": 6447.326486190215,
             "stonkQuoteRevenueUsd": 6156.8288553407465,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 51021.95758507127,
+            "feeIncomeUsd": 51021.957585071264,
             "buybackUsd": 26558.526934219983,
             "buybackCount": 1240,
             "boughtTokens": 531465.3160587333,
@@ -3384,11 +2867,11 @@
           },
           {
             "date": "2026-11-10",
-            "revenueUsd": 35146.59564911651,
-            "platformPairExcludedUsd": 6907.30797773631,
-            "stonkQuoteRevenueUsd": 6820.596398315568,
+            "revenueUsd": 35146.5956491167,
+            "platformPairExcludedUsd": 6907.3079777363055,
+            "stonkQuoteRevenueUsd": 6820.596398315565,
             "feeBurnUsd": 13.764392653837232,
-            "feeIncomeUsd": 42067.66801950666,
+            "feeIncomeUsd": 42067.66801950684,
             "buybackUsd": 21215.55878487424,
             "buybackCount": 1047,
             "boughtTokens": 420172.1012175848,
@@ -3400,11 +2883,11 @@
           },
           {
             "date": "2026-11-09",
-            "revenueUsd": 30241.331408311846,
-            "platformPairExcludedUsd": 7949.769085638415,
-            "stonkQuoteRevenueUsd": 7216.747727795671,
+            "revenueUsd": 30241.331408311948,
+            "platformPairExcludedUsd": 7949.769085638416,
+            "stonkQuoteRevenueUsd": 7216.747727795661,
             "feeBurnUsd": 161.6343939126429,
-            "feeIncomeUsd": 38352.734887862905,
+            "feeIncomeUsd": 38352.73488786301,
             "buybackUsd": 17944.209647096806,
             "buybackCount": 1313,
             "boughtTokens": 342196.38661498704,
@@ -3416,11 +2899,11 @@
           },
           {
             "date": "2026-11-08",
-            "revenueUsd": 24335.010305649324,
-            "platformPairExcludedUsd": 10828.60285672479,
-            "stonkQuoteRevenueUsd": 9457.136123041477,
+            "revenueUsd": 24335.010305649368,
+            "platformPairExcludedUsd": 10828.602856724787,
+            "stonkQuoteRevenueUsd": 9457.136123041462,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 35163.61316237412,
+            "feeIncomeUsd": 35163.61316237415,
             "buybackUsd": 14522.151764633598,
             "buybackCount": 984,
             "boughtTokens": 248164.2471812469,
@@ -3432,11 +2915,11 @@
           },
           {
             "date": "2026-11-07",
-            "revenueUsd": 28469.36261157634,
-            "platformPairExcludedUsd": 12225.240396884326,
+            "revenueUsd": 28469.36261157629,
+            "platformPairExcludedUsd": 12225.24039688432,
             "stonkQuoteRevenueUsd": 11083.498541747509,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 40694.60300846067,
+            "feeIncomeUsd": 40694.60300846061,
             "buybackUsd": 17284.506018663855,
             "buybackCount": 1049,
             "boughtTokens": 201290.5167352428,
@@ -3448,11 +2931,11 @@
           },
           {
             "date": "2026-11-06",
-            "revenueUsd": 61747.311659060404,
-            "platformPairExcludedUsd": 8070.379010217555,
-            "stonkQuoteRevenueUsd": 7590.409548353192,
+            "revenueUsd": 61747.31165906043,
+            "platformPairExcludedUsd": 8070.379010217556,
+            "stonkQuoteRevenueUsd": 7590.409548353193,
             "feeBurnUsd": 13.389415574998123,
-            "feeIncomeUsd": 69831.08008485296,
+            "feeIncomeUsd": 69831.08008485299,
             "buybackUsd": 37206.427150934345,
             "buybackCount": 1200,
             "boughtTokens": 347776.7802993665,
@@ -3464,11 +2947,11 @@
           },
           {
             "date": "2026-11-05",
-            "revenueUsd": 44141.687296618475,
-            "platformPairExcludedUsd": 11878.823776140216,
-            "stonkQuoteRevenueUsd": 11691.711051245939,
+            "revenueUsd": 44141.68729661855,
+            "platformPairExcludedUsd": 11878.823776140214,
+            "stonkQuoteRevenueUsd": 11691.711051245937,
             "feeBurnUsd": 10.194216749440157,
-            "feeIncomeUsd": 56030.70528950813,
+            "feeIncomeUsd": 56030.7052895082,
             "buybackUsd": 25940.66865240826,
             "buybackCount": 1273,
             "boughtTokens": 223748.3676350679,
@@ -3480,11 +2963,11 @@
           },
           {
             "date": "2026-11-04",
-            "revenueUsd": 50043.87408415116,
+            "revenueUsd": 50043.87408415096,
             "platformPairExcludedUsd": 25295.122574851837,
-            "stonkQuoteRevenueUsd": 24943.134016667504,
+            "stonkQuoteRevenueUsd": 24943.134016667496,
             "feeBurnUsd": 42.100082191378334,
-            "feeIncomeUsd": 75381.09674119437,
+            "feeIncomeUsd": 75381.09674119417,
             "buybackUsd": 30403.487042970584,
             "buybackCount": 1486,
             "boughtTokens": 241314.67247310732,
@@ -3496,11 +2979,11 @@
           },
           {
             "date": "2026-11-03",
-            "revenueUsd": 80306.28109470067,
-            "platformPairExcludedUsd": 79617.96431280636,
-            "stonkQuoteRevenueUsd": 79057.72781817071,
+            "revenueUsd": 80306.28109470075,
+            "platformPairExcludedUsd": 79617.96431280633,
+            "stonkQuoteRevenueUsd": 79057.72781817066,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 159924.24540750703,
+            "feeIncomeUsd": 159924.2454075071,
             "buybackUsd": 47911.43810786734,
             "buybackCount": 1540,
             "boughtTokens": 406894.3155869033,
@@ -3528,11 +3011,11 @@
           },
           {
             "date": "2026-11-01",
-            "revenueUsd": 40802.31492371746,
+            "revenueUsd": 40802.314923717415,
             "platformPairExcludedUsd": 3667.5496129285107,
             "stonkQuoteRevenueUsd": 3567.876671856263,
             "feeBurnUsd": 136.78735803598104,
-            "feeIncomeUsd": 44606.65189468195,
+            "feeIncomeUsd": 44606.651894681905,
             "buybackUsd": 24514.518445241276,
             "buybackCount": 1696,
             "boughtTokens": 195285.8139569251,
@@ -3544,11 +3027,11 @@
           },
           {
             "date": "2026-10-31",
-            "revenueUsd": 35659.85573577069,
-            "platformPairExcludedUsd": 5074.290899775106,
-            "stonkQuoteRevenueUsd": 5041.507689449234,
+            "revenueUsd": 35659.855735770674,
+            "platformPairExcludedUsd": 5074.290899775103,
+            "stonkQuoteRevenueUsd": 5041.507689449232,
             "feeBurnUsd": 4.932679163438206,
-            "feeIncomeUsd": 40739.07931470923,
+            "feeIncomeUsd": 40739.07931470921,
             "buybackUsd": 21228.808260340156,
             "buybackCount": 1152,
             "boughtTokens": 161914.22090537424,
@@ -3560,11 +3043,11 @@
           },
           {
             "date": "2026-10-30",
-            "revenueUsd": 76219.46956076648,
-            "platformPairExcludedUsd": 8856.008192533638,
-            "stonkQuoteRevenueUsd": 8326.910553759039,
+            "revenueUsd": 76219.46956076646,
+            "platformPairExcludedUsd": 8856.008192533636,
+            "stonkQuoteRevenueUsd": 8326.910553759037,
             "feeBurnUsd": 25.050729916740796,
-            "feeIncomeUsd": 85100.52848321685,
+            "feeIncomeUsd": 85100.52848321684,
             "buybackUsd": 45993.48932918251,
             "buybackCount": 1499,
             "boughtTokens": 348439.2984243256,
@@ -3576,11 +3059,11 @@
           },
           {
             "date": "2026-10-29",
-            "revenueUsd": 166455.49906230677,
-            "platformPairExcludedUsd": 17570.226801915836,
-            "stonkQuoteRevenueUsd": 17270.90737220219,
+            "revenueUsd": 166455.49906230604,
+            "platformPairExcludedUsd": 17570.22680191583,
+            "stonkQuoteRevenueUsd": 17270.90737220218,
             "feeBurnUsd": 17.03121005158556,
-            "feeIncomeUsd": 184042.7570742742,
+            "feeIncomeUsd": 184042.75707427345,
             "buybackUsd": 103261.48159241008,
             "buybackCount": 1822,
             "boughtTokens": 705295.8855043935,
@@ -3592,11 +3075,11 @@
           },
           {
             "date": "2026-10-28",
-            "revenueUsd": 120782.25103518806,
-            "platformPairExcludedUsd": 46413.53007495191,
-            "stonkQuoteRevenueUsd": 46044.64428984573,
+            "revenueUsd": 120782.2510351884,
+            "platformPairExcludedUsd": 46413.53007495195,
+            "stonkQuoteRevenueUsd": 46044.64428984578,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 167195.78111013997,
+            "feeIncomeUsd": 167195.78111014035,
             "buybackUsd": 69890.25407593443,
             "buybackCount": 1856,
             "boughtTokens": 460132.0869931047,
@@ -3608,11 +3091,11 @@
           },
           {
             "date": "2026-10-27",
-            "revenueUsd": 157505.2075338752,
-            "platformPairExcludedUsd": 44626.67007553625,
-            "stonkQuoteRevenueUsd": 44158.67147865195,
+            "revenueUsd": 157505.2075338755,
+            "platformPairExcludedUsd": 44626.67007553633,
+            "stonkQuoteRevenueUsd": 44158.67147865204,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 202131.87760941143,
+            "feeIncomeUsd": 202131.87760941184,
             "buybackUsd": 94219.75147979548,
             "buybackCount": 1748,
             "boughtTokens": 680608.2476235625,
@@ -3624,11 +3107,11 @@
           },
           {
             "date": "2026-10-26",
-            "revenueUsd": 102603.87728406335,
+            "revenueUsd": 102603.87728406396,
             "platformPairExcludedUsd": 48559.21642247628,
-            "stonkQuoteRevenueUsd": 48275.33933726056,
+            "stonkQuoteRevenueUsd": 48275.33933726055,
             "feeBurnUsd": 30.436912497225386,
-            "feeIncomeUsd": 151193.53061903684,
+            "feeIncomeUsd": 151193.53061903745,
             "buybackUsd": 61169.66135023835,
             "buybackCount": 1564,
             "boughtTokens": 471865.92454436095,
@@ -3640,11 +3123,11 @@
           },
           {
             "date": "2026-10-25",
-            "revenueUsd": 115004.82244003763,
-            "platformPairExcludedUsd": 83959.82019090104,
-            "stonkQuoteRevenueUsd": 83424.62832363693,
+            "revenueUsd": 115004.8224400376,
+            "platformPairExcludedUsd": 83959.8201909009,
+            "stonkQuoteRevenueUsd": 83424.62832363676,
             "feeBurnUsd": 26.86050159359943,
-            "feeIncomeUsd": 198991.50313253226,
+            "feeIncomeUsd": 198991.5031325321,
             "buybackUsd": 69449.0525806247,
             "buybackCount": 1613,
             "boughtTokens": 557919.4754359669,
@@ -3656,11 +3139,11 @@
           },
           {
             "date": "2026-10-24",
-            "revenueUsd": 47056.145514472264,
-            "platformPairExcludedUsd": 14874.252615363695,
-            "stonkQuoteRevenueUsd": 14243.205209516613,
+            "revenueUsd": 47056.14551447224,
+            "platformPairExcludedUsd": 14874.252615363705,
+            "stonkQuoteRevenueUsd": 14243.205209516625,
             "feeBurnUsd": 19.011042707900447,
-            "feeIncomeUsd": 61949.409172543856,
+            "feeIncomeUsd": 61949.40917254384,
             "buybackUsd": 27591.726360649554,
             "buybackCount": 1642,
             "boughtTokens": 249655.4144846281,
@@ -3672,11 +3155,11 @@
           },
           {
             "date": "2026-10-23",
-            "revenueUsd": 160292.86135005762,
+            "revenueUsd": 160292.86135005736,
             "platformPairExcludedUsd": 9938.434529936358,
-            "stonkQuoteRevenueUsd": 9703.150780946733,
+            "stonkQuoteRevenueUsd": 9703.15078094673,
             "feeBurnUsd": 41.40102367495265,
-            "feeIncomeUsd": 170272.69690366893,
+            "feeIncomeUsd": 170272.69690366866,
             "buybackUsd": 96171.26439989649,
             "buybackCount": 4426,
             "boughtTokens": 787697.602219824,
@@ -3688,11 +3171,11 @@
           },
           {
             "date": "2026-10-22",
-            "revenueUsd": 137928.45828403992,
-            "platformPairExcludedUsd": 28645.430102076225,
+            "revenueUsd": 137928.45828404045,
+            "platformPairExcludedUsd": 28645.43010207623,
             "stonkQuoteRevenueUsd": 28322.110058926206,
             "feeBurnUsd": 5.081897583941465,
-            "feeIncomeUsd": 166578.9702837001,
+            "feeIncomeUsd": 166578.97028370062,
             "buybackUsd": 84886.83536122355,
             "buybackCount": 3519,
             "boughtTokens": 743563.7165127847,
@@ -3704,11 +3187,11 @@
           },
           {
             "date": "2026-10-21",
-            "revenueUsd": 133731.81249652852,
-            "platformPairExcludedUsd": 4349.278780262917,
-            "stonkQuoteRevenueUsd": 3949.090370427868,
+            "revenueUsd": 133731.81249652858,
+            "platformPairExcludedUsd": 4349.278780262919,
+            "stonkQuoteRevenueUsd": 3949.090370427867,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 138081.09127679144,
+            "feeIncomeUsd": 138081.0912767915,
             "buybackUsd": 78566.51869957765,
             "buybackCount": 3175,
             "boughtTokens": 600783.3784985242,
@@ -3720,11 +3203,11 @@
           },
           {
             "date": "2026-10-20",
-            "revenueUsd": 164124.0297104231,
-            "platformPairExcludedUsd": 3553.3999179713246,
-            "stonkQuoteRevenueUsd": 2967.4592620137155,
+            "revenueUsd": 164124.02971042288,
+            "platformPairExcludedUsd": 3553.399917971323,
+            "stonkQuoteRevenueUsd": 2967.4592620137137,
             "feeBurnUsd": 22.080106053450027,
-            "feeIncomeUsd": 167699.50973444787,
+            "feeIncomeUsd": 167699.50973444764,
             "buybackUsd": 97974.16928145997,
             "buybackCount": 3066,
             "boughtTokens": 817294.7805662794,
@@ -3736,11 +3219,11 @@
           },
           {
             "date": "2026-10-19",
-            "revenueUsd": 175901.85307179263,
-            "platformPairExcludedUsd": 3350.240588355426,
+            "revenueUsd": 175901.85307179322,
+            "platformPairExcludedUsd": 3350.2405883554266,
             "stonkQuoteRevenueUsd": 2899.7805348483307,
             "feeBurnUsd": 6.425442080030938,
-            "feeIncomeUsd": 179258.5191022281,
+            "feeIncomeUsd": 179258.5191022287,
             "buybackUsd": 105264.72792805766,
             "buybackCount": 2898,
             "boughtTokens": 966213.6132213807,
@@ -3752,11 +3235,11 @@
           },
           {
             "date": "2026-10-18",
-            "revenueUsd": 85850.28361551516,
-            "platformPairExcludedUsd": 6385.728977905503,
-            "stonkQuoteRevenueUsd": 5977.190157959836,
+            "revenueUsd": 85850.28361551513,
+            "platformPairExcludedUsd": 6385.728977905506,
+            "stonkQuoteRevenueUsd": 5977.19015795984,
             "feeBurnUsd": 17.790263354504738,
-            "feeIncomeUsd": 92253.80285677516,
+            "feeIncomeUsd": 92253.80285677513,
             "buybackUsd": 51650.39417881338,
             "buybackCount": 2110,
             "boughtTokens": 532121.6844341378,
@@ -3768,11 +3251,11 @@
           },
           {
             "date": "2026-10-17",
-            "revenueUsd": 107650.5026936712,
-            "platformPairExcludedUsd": 1823.2734934195953,
-            "stonkQuoteRevenueUsd": 1595.374740372464,
+            "revenueUsd": 107650.50269367115,
+            "platformPairExcludedUsd": 1823.273493419595,
+            "stonkQuoteRevenueUsd": 1595.3747403724642,
             "feeBurnUsd": 20.07977879414451,
-            "feeIncomeUsd": 109493.85596588493,
+            "feeIncomeUsd": 109493.85596588488,
             "buybackUsd": 64379.485526441655,
             "buybackCount": 2339,
             "boughtTokens": 593098.4574456569,
@@ -3784,11 +3267,11 @@
           },
           {
             "date": "2026-10-16",
-            "revenueUsd": 187848.30191389183,
-            "platformPairExcludedUsd": 5500.608658749021,
-            "stonkQuoteRevenueUsd": 5074.942125166425,
+            "revenueUsd": 187848.30191389174,
+            "platformPairExcludedUsd": 5500.608658749023,
+            "stonkQuoteRevenueUsd": 5074.942125166424,
             "feeBurnUsd": 47.2552718647686,
-            "feeIncomeUsd": 193396.16584450562,
+            "feeIncomeUsd": 193396.16584450554,
             "buybackUsd": 113106.1711360809,
             "buybackCount": 2912,
             "boughtTokens": 976597.5300081425,
@@ -3800,11 +3283,11 @@
           },
           {
             "date": "2026-10-15",
-            "revenueUsd": 159089.67741489864,
-            "platformPairExcludedUsd": 10033.932431580257,
-            "stonkQuoteRevenueUsd": 9249.844861774647,
+            "revenueUsd": 159089.67741489803,
+            "platformPairExcludedUsd": 10033.932431580259,
+            "stonkQuoteRevenueUsd": 9249.84486177465,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 169123.6098464789,
+            "feeIncomeUsd": 169123.6098464783,
             "buybackUsd": 94628.93661514328,
             "buybackCount": 2762,
             "boughtTokens": 829307.0337523583,
@@ -3816,11 +3299,11 @@
           },
           {
             "date": "2026-10-14",
-            "revenueUsd": 82489.12533439175,
-            "platformPairExcludedUsd": 3161.168958212477,
-            "stonkQuoteRevenueUsd": 2711.8310615319483,
+            "revenueUsd": 82489.12533439191,
+            "platformPairExcludedUsd": 3161.168958212476,
+            "stonkQuoteRevenueUsd": 2711.8310615319488,
             "feeBurnUsd": 8.567190521292675,
-            "feeIncomeUsd": 85658.86148312553,
+            "feeIncomeUsd": 85658.86148312569,
             "buybackUsd": 49624.617986202364,
             "buybackCount": 2901,
             "boughtTokens": 417551.0826480188,
@@ -3832,11 +3315,11 @@
           },
           {
             "date": "2026-10-13",
-            "revenueUsd": 120996.57680035935,
-            "platformPairExcludedUsd": 4128.606869885656,
-            "stonkQuoteRevenueUsd": 3640.819675057582,
+            "revenueUsd": 120996.57680035943,
+            "platformPairExcludedUsd": 4128.606869885657,
+            "stonkQuoteRevenueUsd": 3640.819675057581,
             "feeBurnUsd": 59.841128065704325,
-            "feeIncomeUsd": 125185.02479831071,
+            "feeIncomeUsd": 125185.02479831078,
             "buybackUsd": 73457.94124755525,
             "buybackCount": 3134,
             "boughtTokens": 594084.6183843027,
@@ -3848,11 +3331,11 @@
           },
           {
             "date": "2026-10-12",
-            "revenueUsd": 219501.2102276481,
-            "platformPairExcludedUsd": 5877.435919269351,
-            "stonkQuoteRevenueUsd": 5275.196182163334,
+            "revenueUsd": 219501.21022764823,
+            "platformPairExcludedUsd": 5877.435919269358,
+            "stonkQuoteRevenueUsd": 5275.19618216334,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 225378.64614691742,
+            "feeIncomeUsd": 225378.6461469176,
             "buybackUsd": 130099.63768343853,
             "buybackCount": 3182,
             "boughtTokens": 872411.284276962,
@@ -3864,11 +3347,11 @@
           },
           {
             "date": "2026-10-11",
-            "revenueUsd": 146679.72038764606,
-            "platformPairExcludedUsd": 6253.755222421858,
-            "stonkQuoteRevenueUsd": 5809.251664873891,
+            "revenueUsd": 146679.72038764533,
+            "platformPairExcludedUsd": 6253.75522242185,
+            "stonkQuoteRevenueUsd": 5809.251664873885,
             "feeBurnUsd": 0,
-            "feeIncomeUsd": 152933.47561006792,
+            "feeIncomeUsd": 152933.47561006717,
             "buybackUsd": 88161.80863211531,
             "buybackCount": 3008,
             "boughtTokens": 613774.1360400611,
@@ -3880,11 +3363,11 @@
           },
           {
             "date": "2026-10-10",
-            "revenueUsd": 140598.82712688463,
-            "platformPairExcludedUsd": 4678.104314802034,
-            "stonkQuoteRevenueUsd": 4277.47373555364,
+            "revenueUsd": 140598.8271268846,
+            "platformPairExcludedUsd": 4678.1043148020335,
+            "stonkQuoteRevenueUsd": 4277.473735553638,
             "feeBurnUsd": 26.956242402936137,
-            "feeIncomeUsd": 145303.8876840896,
+            "feeIncomeUsd": 145303.88768408957,
             "buybackUsd": 84189.5182522017,
             "buybackCount": 3049,
             "boughtTokens": 610835.0932428085,
@@ -3896,11 +3379,11 @@
           },
           {
             "date": "2026-10-09",
-            "revenueUsd": 179603.34674026145,
+            "revenueUsd": 179603.34674026156,
             "platformPairExcludedUsd": 7726.4114173024445,
             "stonkQuoteRevenueUsd": 7195.090558370846,
             "feeBurnUsd": 36.11292599074915,
-            "feeIncomeUsd": 187365.87108355464,
+            "feeIncomeUsd": 187365.87108355475,
             "buybackUsd": 107830.08241085499,
             "buybackCount": 3288,
             "boughtTokens": 739522.2420329426,
@@ -3912,11 +3395,11 @@
           },
           {
             "date": "2026-10-08",
-            "revenueUsd": 293814.2844186987,
-            "platformPairExcludedUsd": 16552.08547065425,
+            "revenueUsd": 293814.28441869636,
+            "platformPairExcludedUsd": 16552.085470654245,
             "stonkQuoteRevenueUsd": 14687.36522466356,
             "feeBurnUsd": 46.689910498920554,
-            "feeIncomeUsd": 310413.05979985185,
+            "feeIncomeUsd": 310413.0597998495,
             "buybackUsd": 176523.3345261159,
             "buybackCount": 2965,
             "boughtTokens": 1120986.9198163936,
@@ -3928,11 +3411,11 @@
           },
           {
             "date": "2026-10-07",
-            "revenueUsd": 256261.15612350978,
-            "platformPairExcludedUsd": 10050.693791688147,
-            "stonkQuoteRevenueUsd": 9177.243226160375,
+            "revenueUsd": 256261.15612351056,
+            "platformPairExcludedUsd": 10050.693791688136,
+            "stonkQuoteRevenueUsd": 9177.243226160364,
             "feeBurnUsd": 4.641215195739628,
-            "feeIncomeUsd": 266316.4911303937,
+            "feeIncomeUsd": 266316.49113039445,
             "buybackUsd": 153269.0212287894,
             "buybackCount": 3636,
             "boughtTokens": 810354.1770119927,
@@ -3944,11 +3427,11 @@
           },
           {
             "date": "2026-10-06",
-            "revenueUsd": 461540.084877275,
-            "platformPairExcludedUsd": 18504.96152752632,
-            "stonkQuoteRevenueUsd": 17685.95183310716,
+            "revenueUsd": 461540.0848772753,
+            "platformPairExcludedUsd": 18504.961527526313,
+            "stonkQuoteRevenueUsd": 17685.951833107145,
             "feeBurnUsd": 24.772018865980325,
-            "feeIncomeUsd": 480069.8184236673,
+            "feeIncomeUsd": 480069.8184236676,
             "buybackUsd": 277190.36990285246,
             "buybackCount": 4960,
             "boughtTokens": 1373369.939662202,
@@ -3960,11 +3443,11 @@
           },
           {
             "date": "2026-10-05",
-            "revenueUsd": 456429.2586257891,
-            "platformPairExcludedUsd": 8983.038450280139,
-            "stonkQuoteRevenueUsd": 8527.503020001443,
+            "revenueUsd": 456429.25862578594,
+            "platformPairExcludedUsd": 8983.038450280132,
+            "stonkQuoteRevenueUsd": 8527.503020001437,
             "feeBurnUsd": 16.406092022389082,
-            "feeIncomeUsd": 465428.7031680916,
+            "feeIncomeUsd": 465428.70316808845,
             "buybackUsd": 274231.7724279262,
             "buybackCount": 5385,
             "boughtTokens": 1369591.075720302,
@@ -3976,11 +3459,11 @@
           },
           {
             "date": "2026-10-04",
-            "revenueUsd": 590268.3639079517,
-            "platformPairExcludedUsd": 17369.960014469354,
-            "stonkQuoteRevenueUsd": 16422.374911405866,
+            "revenueUsd": 590268.363907951,
+            "platformPairExcludedUsd": 17369.96001446936,
+            "stonkQuoteRevenueUsd": 16422.374911405863,
             "feeBurnUsd": 55.26226674626533,
-            "feeIncomeUsd": 607693.5861891673,
+            "feeIncomeUsd": 607693.5861891666,
             "buybackUsd": 353601.38631276716,
             "buybackCount": 5287,
             "boughtTokens": 1742216.1393489684,
@@ -3992,11 +3475,11 @@
           },
           {
             "date": "2026-10-03",
-            "revenueUsd": 365714.25608075014,
-            "platformPairExcludedUsd": 30862.485501819257,
-            "stonkQuoteRevenueUsd": 30428.81873632025,
+            "revenueUsd": 365714.25608074927,
+            "platformPairExcludedUsd": 30862.485501819185,
+            "stonkQuoteRevenueUsd": 30428.818736320165,
             "feeBurnUsd": 0.3143279296466456,
-            "feeIncomeUsd": 396577.055910499,
+            "feeIncomeUsd": 396577.0559104981,
             "buybackUsd": 219316.29044209377,
             "buybackCount": 6053,
             "boughtTokens": 951710.9216188266,
@@ -4009,8 +3492,8 @@
           {
             "date": "2026-10-02",
             "revenueUsd": 694664.3452360794,
-            "platformPairExcludedUsd": 30034.023798647464,
-            "stonkQuoteRevenueUsd": 29557.86834051973,
+            "platformPairExcludedUsd": 30034.023798647446,
+            "stonkQuoteRevenueUsd": 29557.868340519715,
             "feeBurnUsd": 54.82916498573312,
             "feeIncomeUsd": 724753.1981997126,
             "buybackUsd": 417358.93733133754,
@@ -4024,11 +3507,11 @@
           },
           {
             "date": "2026-10-01",
-            "revenueUsd": 893225.9450488283,
-            "platformPairExcludedUsd": 40186.25663929052,
-            "stonkQuoteRevenueUsd": 39402.186524627876,
+            "revenueUsd": 893225.9450488263,
+            "platformPairExcludedUsd": 40186.25663929048,
+            "stonkQuoteRevenueUsd": 39402.18652462785,
             "feeBurnUsd": 195.20127003823924,
-            "feeIncomeUsd": 933607.402958157,
+            "feeIncomeUsd": 933607.402958155,
             "buybackUsd": 535244.2978268873,
             "buybackCount": 5447,
             "boughtTokens": 2202009.5043385336,
@@ -4040,11 +3523,11 @@
           },
           {
             "date": "2026-09-30",
-            "revenueUsd": 980100.9100272529,
-            "platformPairExcludedUsd": 64238.41194757444,
-            "stonkQuoteRevenueUsd": 63374.62880536137,
+            "revenueUsd": 980100.9100272539,
+            "platformPairExcludedUsd": 64238.41194757448,
+            "stonkQuoteRevenueUsd": 63374.62880536143,
             "feeBurnUsd": 42.617091291225876,
-            "feeIncomeUsd": 1044381.9390661186,
+            "feeIncomeUsd": 1044381.9390661196,
             "buybackUsd": 587211.0490203713,
             "buybackCount": 6800,
             "boughtTokens": 2161242.581230999,
@@ -4056,11 +3539,11 @@
           },
           {
             "date": "2026-09-29",
-            "revenueUsd": 1163258.113492786,
-            "platformPairExcludedUsd": 38667.81273427332,
-            "stonkQuoteRevenueUsd": 37507.22438435233,
+            "revenueUsd": 1163258.1134927813,
+            "platformPairExcludedUsd": 38667.81273427323,
+            "stonkQuoteRevenueUsd": 37507.22438435222,
             "feeBurnUsd": 179.7097739112658,
-            "feeIncomeUsd": 1202105.6360009704,
+            "feeIncomeUsd": 1202105.6360009657,
             "buybackUsd": 703179.1086068882,
             "buybackCount": 6331,
             "boughtTokens": 2664853.8088547094,
@@ -4072,11 +3555,11 @@
           },
           {
             "date": "2026-09-28",
-            "revenueUsd": 619406.3609935429,
-            "platformPairExcludedUsd": 22335.514429962703,
-            "stonkQuoteRevenueUsd": 21424.440871856474,
+            "revenueUsd": 619406.3609935417,
+            "platformPairExcludedUsd": 22335.514429962695,
+            "stonkQuoteRevenueUsd": 21424.440871856492,
             "feeBurnUsd": 52.472878941639614,
-            "feeIncomeUsd": 641794.3483024474,
+            "feeIncomeUsd": 641794.3483024461,
             "buybackUsd": 372628.8486973483,
             "buybackCount": 7379,
             "boughtTokens": 1483531.6865684986,
@@ -4088,11 +3571,11 @@
           },
           {
             "date": "2026-09-27",
-            "revenueUsd": 526393.1542173229,
-            "platformPairExcludedUsd": 21945.722363891826,
-            "stonkQuoteRevenueUsd": 21151.383809251503,
+            "revenueUsd": 526393.1542173235,
+            "platformPairExcludedUsd": 21945.722363891815,
+            "stonkQuoteRevenueUsd": 21151.383809251478,
             "feeBurnUsd": 9.095364128273062,
-            "feeIncomeUsd": 548347.971945343,
+            "feeIncomeUsd": 548347.9719453435,
             "buybackUsd": 316238.61901639175,
             "buybackCount": 8714,
             "boughtTokens": 1143229.4868279828,
@@ -4104,11 +3587,11 @@
           },
           {
             "date": "2026-09-26",
-            "revenueUsd": 630301.2986235806,
-            "platformPairExcludedUsd": 42850.02291605202,
-            "stonkQuoteRevenueUsd": 41599.395963835545,
+            "revenueUsd": 630301.2986235833,
+            "platformPairExcludedUsd": 42850.02291605194,
+            "stonkQuoteRevenueUsd": 41599.39596383547,
             "feeBurnUsd": 48.24835644518102,
-            "feeIncomeUsd": 673199.5698960779,
+            "feeIncomeUsd": 673199.5698960804,
             "buybackUsd": 376494.73575664026,
             "buybackCount": 8086,
             "boughtTokens": 1335528.725026395,
@@ -4120,11 +3603,11 @@
           },
           {
             "date": "2026-09-25",
-            "revenueUsd": 965962.4066531538,
-            "platformPairExcludedUsd": 49963.82310994308,
-            "stonkQuoteRevenueUsd": 49531.664964053045,
+            "revenueUsd": 965962.4066531596,
+            "platformPairExcludedUsd": 49963.82310994309,
+            "stonkQuoteRevenueUsd": 49531.66496405304,
             "feeBurnUsd": 77.37268008322232,
-            "feeIncomeUsd": 1016003.6024431802,
+            "feeIncomeUsd": 1016003.602443186,
             "buybackUsd": 580634.4870484382,
             "buybackCount": 8679,
             "boughtTokens": 1803059.1294275525,
@@ -4136,11 +3619,11 @@
           },
           {
             "date": "2026-09-24",
-            "revenueUsd": 1095923.7375604194,
-            "platformPairExcludedUsd": 109856.43136832076,
-            "stonkQuoteRevenueUsd": 108911.90751446823,
+            "revenueUsd": 1095923.7375604159,
+            "platformPairExcludedUsd": 109856.43136832071,
+            "stonkQuoteRevenueUsd": 108911.90751446821,
             "feeBurnUsd": 126.79776181509037,
-            "feeIncomeUsd": 1205906.9666905552,
+            "feeIncomeUsd": 1205906.9666905517,
             "buybackUsd": 672720.521864375,
             "buybackCount": 9191,
             "boughtTokens": 1861906.065013665,
@@ -4152,11 +3635,11 @@
           },
           {
             "date": "2026-09-23",
-            "revenueUsd": 1509466.7138747796,
-            "platformPairExcludedUsd": 60693.837113343376,
-            "stonkQuoteRevenueUsd": 59646.601451507144,
+            "revenueUsd": 1509466.7138747917,
+            "platformPairExcludedUsd": 60693.83711334328,
+            "stonkQuoteRevenueUsd": 59646.60145150704,
             "feeBurnUsd": 303.1806042886533,
-            "feeIncomeUsd": 1570463.7315924116,
+            "feeIncomeUsd": 1570463.7315924235,
             "buybackUsd": 1130911.9026433197,
             "buybackCount": 4142,
             "boughtTokens": 3551903.3142144047,
@@ -4168,11 +3651,11 @@
           },
           {
             "date": "2026-09-22",
-            "revenueUsd": 1532433.4203966,
-            "platformPairExcludedUsd": 164225.58816576368,
-            "stonkQuoteRevenueUsd": 162247.79419122642,
+            "revenueUsd": 1532433.4203965948,
+            "platformPairExcludedUsd": 164225.58816576374,
+            "stonkQuoteRevenueUsd": 162247.79419122636,
             "feeBurnUsd": 415.7821202977854,
-            "feeIncomeUsd": 1697074.7906826616,
+            "feeIncomeUsd": 1697074.7906826565,
             "buybackUsd": 717397.259451111,
             "buybackCount": 6282,
             "boughtTokens": 2115637.7915909095,
@@ -4184,11 +3667,11 @@
           },
           {
             "date": "2026-09-21",
-            "revenueUsd": 2113836.704103778,
-            "platformPairExcludedUsd": 104814.0757740417,
-            "stonkQuoteRevenueUsd": 102491.59594293489,
+            "revenueUsd": 2113836.7041037814,
+            "platformPairExcludedUsd": 104814.07577404154,
+            "stonkQuoteRevenueUsd": 102491.59594293477,
             "feeBurnUsd": 691.4638439487439,
-            "feeIncomeUsd": 2219342.2437217687,
+            "feeIncomeUsd": 2219342.2437217715,
             "buybackUsd": 1227424.9226400023,
             "buybackCount": 8554,
             "boughtTokens": 3304083.4790061354,
@@ -4200,11 +3683,11 @@
           },
           {
             "date": "2026-09-20",
-            "revenueUsd": 1119344.7719102758,
-            "platformPairExcludedUsd": 43094.45034785327,
+            "revenueUsd": 1119344.771910287,
+            "platformPairExcludedUsd": 43094.450347853286,
             "stonkQuoteRevenueUsd": 41326.73648323318,
             "feeBurnUsd": 290.8598743409512,
-            "feeIncomeUsd": 1162730.08213247,
+            "feeIncomeUsd": 1162730.0821324813,
             "buybackUsd": 671058.2962332413,
             "buybackCount": 10937,
             "boughtTokens": 2266124.64678704,
@@ -4216,11 +3699,11 @@
           },
           {
             "date": "2026-09-19",
-            "revenueUsd": 1251411.5921050995,
-            "platformPairExcludedUsd": 67461.09912145353,
-            "stonkQuoteRevenueUsd": 65469.69220556551,
+            "revenueUsd": 1251411.5921050955,
+            "platformPairExcludedUsd": 67461.09912145356,
+            "stonkQuoteRevenueUsd": 65469.69220556537,
             "feeBurnUsd": 169.7153879842245,
-            "feeIncomeUsd": 1319042.4066145371,
+            "feeIncomeUsd": 1319042.4066145332,
             "buybackUsd": 749636.2178174437,
             "buybackCount": 10456,
             "boughtTokens": 2793283.020941665,
@@ -4232,11 +3715,11 @@
           },
           {
             "date": "2026-09-18",
-            "revenueUsd": 1120578.9489319124,
-            "platformPairExcludedUsd": 40427.04561057433,
-            "stonkQuoteRevenueUsd": 38985.214081358856,
+            "revenueUsd": 1120578.948931914,
+            "platformPairExcludedUsd": 40427.04561057435,
+            "stonkQuoteRevenueUsd": 38985.21408135886,
             "feeBurnUsd": 162.56869502306785,
-            "feeIncomeUsd": 1161168.5632375097,
+            "feeIncomeUsd": 1161168.5632375113,
             "buybackUsd": 672012.4008107644,
             "buybackCount": 6662,
             "boughtTokens": 2598052.95759979,
@@ -4248,11 +3731,11 @@
           },
           {
             "date": "2026-09-17",
-            "revenueUsd": 900646.185580194,
-            "platformPairExcludedUsd": 52802.78835054492,
-            "stonkQuoteRevenueUsd": 51080.069695849255,
+            "revenueUsd": 900646.1855801933,
+            "platformPairExcludedUsd": 52802.78835054487,
+            "stonkQuoteRevenueUsd": 51080.06969584922,
             "feeBurnUsd": 470.50281782242047,
-            "feeIncomeUsd": 953919.4767485613,
+            "feeIncomeUsd": 953919.4767485606,
             "buybackUsd": 541460.3500319953,
             "buybackCount": 2778,
             "boughtTokens": 2389460.7887598732,
@@ -4265,10 +3748,10 @@
           {
             "date": "2026-09-16",
             "revenueUsd": 561373.0288964002,
-            "platformPairExcludedUsd": 43016.68323733528,
-            "stonkQuoteRevenueUsd": 40889.78828549972,
+            "platformPairExcludedUsd": 43016.68323733524,
+            "stonkQuoteRevenueUsd": 40889.78828549967,
             "feeBurnUsd": 534.949070862968,
-            "feeIncomeUsd": 604924.6612045985,
+            "feeIncomeUsd": 604924.6612045984,
             "buybackUsd": 335378.6671915579,
             "buybackCount": 3651,
             "boughtTokens": 1921861.177780006,
@@ -4280,11 +3763,11 @@
           },
           {
             "date": "2026-09-15",
-            "revenueUsd": 599181.27578242,
-            "platformPairExcludedUsd": 38931.740503911715,
-            "stonkQuoteRevenueUsd": 36777.85785587669,
+            "revenueUsd": 599181.2757824217,
+            "platformPairExcludedUsd": 38931.740503911744,
+            "stonkQuoteRevenueUsd": 36777.85785587675,
             "feeBurnUsd": 496.20934722741345,
-            "feeIncomeUsd": 638609.225633559,
+            "feeIncomeUsd": 638609.2256335608,
             "buybackUsd": 357847.5130599209,
             "buybackCount": 3925,
             "boughtTokens": 1942801.4176315104,
@@ -4296,11 +3779,11 @@
           },
           {
             "date": "2026-09-14",
-            "revenueUsd": 870664.3581579443,
-            "platformPairExcludedUsd": 66534.43861702167,
-            "stonkQuoteRevenueUsd": 63352.48384458362,
+            "revenueUsd": 870664.3581579418,
+            "platformPairExcludedUsd": 66534.43861702173,
+            "stonkQuoteRevenueUsd": 63352.48384458363,
             "feeBurnUsd": 547.8883138796931,
-            "feeIncomeUsd": 937746.6850888457,
+            "feeIncomeUsd": 937746.6850888433,
             "buybackUsd": 517396.0412525637,
             "buybackCount": 4496,
             "boughtTokens": 2399220.280970396,
@@ -4312,11 +3795,11 @@
           },
           {
             "date": "2026-09-13",
-            "revenueUsd": 900903.6560629064,
-            "platformPairExcludedUsd": 86828.94009166135,
-            "stonkQuoteRevenueUsd": 83401.1109985092,
+            "revenueUsd": 900903.6560629102,
+            "platformPairExcludedUsd": 86828.94009166126,
+            "stonkQuoteRevenueUsd": 83401.1109985091,
             "feeBurnUsd": 1389.6397516394782,
-            "feeIncomeUsd": 989122.2359062072,
+            "feeIncomeUsd": 989122.235906211,
             "buybackUsd": 538654.6373630062,
             "buybackCount": 4811,
             "boughtTokens": 2045556.4545674692,
@@ -4328,11 +3811,11 @@
           },
           {
             "date": "2026-09-12",
-            "revenueUsd": 1045810.1968834708,
-            "platformPairExcludedUsd": 126541.03452185635,
-            "stonkQuoteRevenueUsd": 123203.44669877739,
+            "revenueUsd": 1045810.1968834712,
+            "platformPairExcludedUsd": 126541.03452185633,
+            "stonkQuoteRevenueUsd": 123203.4466987774,
             "feeBurnUsd": 974.6134089753175,
-            "feeIncomeUsd": 1173325.8448143024,
+            "feeIncomeUsd": 1173325.8448143029,
             "buybackUsd": 653347.603215564,
             "buybackCount": 3116,
             "boughtTokens": 2218230.8405622626,
@@ -4344,11 +3827,11 @@
           },
           {
             "date": "2026-09-11",
-            "revenueUsd": 2205092.1350248354,
-            "platformPairExcludedUsd": 350506.77666971326,
-            "stonkQuoteRevenueUsd": 334324.4867414898,
+            "revenueUsd": 2205092.1350248335,
+            "platformPairExcludedUsd": 350506.7766697136,
+            "stonkQuoteRevenueUsd": 334324.4867414902,
             "feeBurnUsd": 1805.0823110611082,
-            "feeIncomeUsd": 2557403.99400561,
+            "feeIncomeUsd": 2557403.9940056084,
             "buybackUsd": 1269778.0003211806,
             "buybackCount": 4028,
             "boughtTokens": 4547062.452416975,
@@ -4360,11 +3843,11 @@
           },
           {
             "date": "2026-09-10",
-            "revenueUsd": 867101.5246595882,
-            "platformPairExcludedUsd": 59102.54320997894,
-            "stonkQuoteRevenueUsd": 53322.17090184627,
+            "revenueUsd": 867101.5246595901,
+            "platformPairExcludedUsd": 59102.54320997891,
+            "stonkQuoteRevenueUsd": 53322.17090184621,
             "feeBurnUsd": 4809.528983584388,
-            "feeIncomeUsd": 931013.5968531516,
+            "feeIncomeUsd": 931013.5968531534,
             "buybackUsd": 525198.5011681917,
             "buybackCount": 4999,
             "boughtTokens": 2640084.418304308,
@@ -4376,11 +3859,11 @@
           },
           {
             "date": "2026-09-09",
-            "revenueUsd": 1355591.1077829888,
-            "platformPairExcludedUsd": 127149.29690002267,
-            "stonkQuoteRevenueUsd": 116681.34822522508,
+            "revenueUsd": 1355591.1077829872,
+            "platformPairExcludedUsd": 127149.29690002257,
+            "stonkQuoteRevenueUsd": 116681.34822522498,
             "feeBurnUsd": 908.4753167978866,
-            "feeIncomeUsd": 1483648.8799998094,
+            "feeIncomeUsd": 1483648.8799998076,
             "buybackUsd": 814042.999266002,
             "buybackCount": 6192,
             "boughtTokens": 4186694.8675708217,
@@ -4392,11 +3875,11 @@
           },
           {
             "date": "2026-09-08",
-            "revenueUsd": 1341249.3647007248,
-            "platformPairExcludedUsd": 81439.5611069408,
+            "revenueUsd": 1341249.3647007262,
+            "platformPairExcludedUsd": 81439.56110694082,
             "stonkQuoteRevenueUsd": 75582.74399017349,
             "feeBurnUsd": 2124.73008330636,
-            "feeIncomeUsd": 1424813.655890972,
+            "feeIncomeUsd": 1424813.6558909733,
             "buybackUsd": 783380.3856379878,
             "buybackCount": 6291,
             "boughtTokens": 4711663.71754753,
@@ -4408,11 +3891,11 @@
           },
           {
             "date": "2026-09-07",
-            "revenueUsd": 1198986.595026539,
-            "platformPairExcludedUsd": 33629.313086032555,
-            "stonkQuoteRevenueUsd": 26939.699968892513,
+            "revenueUsd": 1198986.5950265445,
+            "platformPairExcludedUsd": 33629.31308603253,
+            "stonkQuoteRevenueUsd": 26939.69996889252,
             "feeBurnUsd": 3057.217074350445,
-            "feeIncomeUsd": 1235673.125186922,
+            "feeIncomeUsd": 1235673.1251869276,
             "buybackUsd": 719516.4534626659,
             "buybackCount": 6902,
             "boughtTokens": 5464333.751326271,
@@ -4424,11 +3907,11 @@
           },
           {
             "date": "2026-09-06",
-            "revenueUsd": 1508194.5494740927,
-            "platformPairExcludedUsd": 58965.726970781536,
-            "stonkQuoteRevenueUsd": 36264.55177629471,
+            "revenueUsd": 1508194.5494740896,
+            "platformPairExcludedUsd": 58965.72697078154,
+            "stonkQuoteRevenueUsd": 36264.55177629474,
             "feeBurnUsd": 10463.6097467695,
-            "feeIncomeUsd": 1577623.8861916438,
+            "feeIncomeUsd": 1577623.8861916407,
             "buybackUsd": 904502.7482378255,
             "buybackCount": 5083,
             "boughtTokens": 6719789.912157063,
@@ -4440,11 +3923,11 @@
           },
           {
             "date": "2026-09-05",
-            "revenueUsd": 186107.63435034285,
-            "platformPairExcludedUsd": 7940.925006701915,
-            "stonkQuoteRevenueUsd": 3520.198649016023,
+            "revenueUsd": 186107.6343503428,
+            "platformPairExcludedUsd": 7940.9250067019175,
+            "stonkQuoteRevenueUsd": 3520.1986490160234,
             "feeBurnUsd": 800.3472370835466,
-            "feeIncomeUsd": 194848.9065941283,
+            "feeIncomeUsd": 194848.90659412826,
             "buybackUsd": 110863.87317045368,
             "buybackCount": 2181,
             "boughtTokens": 3108699.1572700148,
@@ -4540,12 +4023,493 @@
           "order": "desc",
           "nextCursor": "eyJrIjoiZGFpbHkiLCJvIjoiZGVzYyIsInYiOnsiZGF5IjoiMjAyNi0wOC0zMSJ9fQ"
         },
-        "generatedAt": "2026-12-08T14:39:57.423Z"
+        "generatedAt": "2026-12-08T15:00:06.403Z"
+      }
+    },
+    "buybacks": {
+      "status": "ok",
+      "fetchedAt": "2026-12-08T15:15:05+00:00",
+      "sourceAsOf": null,
+      "url": "https://www.stonkfun.xyz/api/v2/revenue/buybacks?limit=12&order=desc",
+      "data": {
+        "rows": [
+          {
+            "signature": "49A9BCFncscdVomULcK5kPgWZd8L6E7fFxNrjUrU69Jgw9GcQDuwtWTMSenPJj3FK2UrQ1LY3veZWhkagMomm3J6",
+            "quoteMint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+            "quoteSymbol": "STRK",
+            "spentTokens": 166.825198399,
+            "spentValueUsd": 8.682445249620564,
+            "boughtTokens": 158.881980852,
+            "boughtValueUsd": 8.678685478090312,
+            "burnSignature": "2qTYfunbif7chSg3rR8Yzt1wSnLtqgQR9Vsu7PkgcbuL2UPb58RUgqFZ8oEykMRi7vmz4oyuf6nHyj4WpkCjwh1r",
+            "createdAt": "2026-12-08T15:12:22.211Z"
+          },
+          {
+            "signature": "3ZJtcfCaxdJjxzYAq51rWuvZgqmyDEKxjLLVX7SAQgHGMrfbDjAJzi8uvx7MjeGpPmb8j8KWJ83yRgz2enGtm2jj",
+            "quoteMint": "So11111111111111111111111111111111111111112",
+            "quoteSymbol": "SOL",
+            "spentTokens": 0.094236627,
+            "spentValueUsd": 5.550877989977037,
+            "boughtTokens": 101.843388674,
+            "boughtValueUsd": 5.563039518923678,
+            "burnSignature": "2qTYfunbif7chSg3rR8Yzt1wSnLtqgQR9Vsu7PkgcbuL2UPb58RUgqFZ8oEykMRi7vmz4oyuf6nHyj4WpkCjwh1r",
+            "createdAt": "2026-12-08T15:12:22.186Z"
+          },
+          {
+            "signature": "4ajQUTQ9Qcpnh96Tvd25JP6LNPu6Eac17H2C25bWYMPgtFYzoD19CNxHAJYGB9QkMvfngEJsTX44zfqXXCqEk6gu",
+            "quoteMint": "HsRpHQn6VbyMs5b5j5SV6xQ2VvpvvCCzu19GjytVSCoz",
+            "quoteSymbol": "STRK",
+            "spentTokens": 149.827343649,
+            "spentValueUsd": 7.9102444922052895,
+            "boughtTokens": 144.089325559,
+            "boughtValueUsd": 7.827381282272595,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:32.197Z"
+          },
+          {
+            "signature": "5hCKnHW5JoYuPN8FHLJ48vwjhqL62MtXduMGjYVxqRDkJQnRXYG1QpcaTQT4zuQREdezQq7EPTqd292qsqV6om94",
+            "quoteMint": "WXMRyRZhsa19ety5erZhHg4N3xj3EVN92u94422teJp",
+            "quoteSymbol": "XMR",
+            "spentTokens": 0.0169947924,
+            "spentValueUsd": 5.675934208662468,
+            "boughtTokens": 104.097766194,
+            "boughtValueUsd": 5.6549151262399695,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:32.188Z"
+          },
+          {
+            "signature": "LQ94VyAkgo3CUo6Yf1582bCZmmnxekFrBsWygvd6RVpKjiymJZttquDFG1wVjjqvGAtWhGrSfjHX5ix9QfDsCsK",
+            "quoteMint": "Xsa62P5mvPszXL1krVUnU5ar38bBSVcWAB6fmPCo5Zu",
+            "quoteSymbol": "METAX",
+            "spentTokens": 0.00794793,
+            "spentValueUsd": 5.268374037006768,
+            "boughtTokens": 96.406497206,
+            "boughtValueUsd": 5.237101421581161,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:32.179Z"
+          },
+          {
+            "signature": "5UB6WeEHexbPFTzd8DAgTQ3R9duQyzdz7YSk83m5rsmxEwxcSQXQtPg5xvxEtjNSyvsTPY2nVQgwQHTc8eTLjmcg",
+            "quoteMint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+            "quoteSymbol": "NVDAX",
+            "spentTokens": 0.08252849,
+            "spentValueUsd": 10.852231037496033,
+            "boughtTokens": 198.913987092,
+            "boughtValueUsd": 10.805627781973353,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:31.942Z"
+          },
+          {
+            "signature": "54QQd98E3vLFrX8wR8PU27V1hpAaymr16XZKujUFggGtqDsw4wmrLh9iPkVV26L1vczP5aQXTuSavPWtEFQP8nuR",
+            "quoteMint": "So11111111111111111111111111111111111111112",
+            "quoteSymbol": "SOL",
+            "spentTokens": 0.103038378,
+            "spentValueUsd": 6.091915278452847,
+            "boughtTokens": 111.657386257,
+            "boughtValueUsd": 6.065577250950863,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:31.933Z"
+          },
+          {
+            "signature": "3p6u9RA2diCbJmed9s7RP5KTZafpk4dRKkKEReTxR66BsNau2F55VixuNxBGsAsD5cPs5vnj7KNUzzQbgJaFayfa",
+            "quoteMint": "Pren1FvFX6J3E4kXhJuCiAD5aDmGEb7qJRncwA8Lkhw",
+            "quoteSymbol": "ANTHROPIC",
+            "spentTokens": 0.007671573,
+            "spentValueUsd": 5.681268458003754,
+            "boughtTokens": 104.491067127,
+            "boughtValueUsd": 5.676280458816281,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:31.923Z"
+          },
+          {
+            "signature": "2Kvp1sP5niqjYpLbxpXP2X7Fu8eqRFq4RBpYmUzZXHajA1TyJGFRajTHjsrSJo7Wc6ESG5jcem4XQGP2nsR93G5x",
+            "quoteMint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
+            "quoteSymbol": "ZEC",
+            "spentTokens": 0.0265559,
+            "spentValueUsd": 19.593720349032036,
+            "boughtTokens": 359.041072583,
+            "boughtValueUsd": 19.50423017250158,
+            "burnSignature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "createdAt": "2026-12-08T15:07:31.911Z"
+          },
+          {
+            "signature": "3GpXm8tyMxptCgn46oc99GShmE55T2PdpvztVpaJgWhZYPr3VMAL1BGJcjLAK3SHY8mQN6LHXHmbQYGR5zcPw9Nr",
+            "quoteMint": "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ",
+            "quoteSymbol": "HIGGSFIELD",
+            "spentTokens": 0.009628295,
+            "spentValueUsd": 5.384711595457442,
+            "boughtTokens": 99.003366488,
+            "boughtValueUsd": 5.392505129453337,
+            "burnSignature": "4HdEp3kbwSgTjs9NboN2DEhYZTAN3NfwJ9opQnQrCjJKY3KnuQThAoN6NsoHrZ17Ya4G8iyWitctvCRpXYD3cQqL",
+            "createdAt": "2026-12-08T14:57:22.512Z"
+          },
+          {
+            "signature": "qBBRNxoFPMf5q95bf8qrwUkL95fh9y67n7kC8KuawJksKkKVrsoT9J7yNj8NMxmZs4chPVmNDEhE811XvZeGxLP",
+            "quoteMint": "Xs3oZwbHvqis4NYcf4YKWmEia2eC84wSiVrcYcTqpH8",
+            "quoteSymbol": "SPCXX",
+            "spentTokens": 0.29192096,
+            "spentValueUsd": 38.60210438889571,
+            "boughtTokens": 706.044177075,
+            "boughtValueUsd": 38.456741235754635,
+            "burnSignature": "4HdEp3kbwSgTjs9NboN2DEhYZTAN3NfwJ9opQnQrCjJKY3KnuQThAoN6NsoHrZ17Ya4G8iyWitctvCRpXYD3cQqL",
+            "createdAt": "2026-12-08T14:57:22.500Z"
+          },
+          {
+            "signature": "Hbex8TaqfMWqAF4g3PeyG4wPKraTKtaHpBQ6YxsPrVyZSCv7EZgkMssoD8pG3fWceyapXRuVDa8oWf1ybzF9CdN",
+            "quoteMint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
+            "quoteSymbol": "NVDAX",
+            "spentTokens": 0.23168921,
+            "spentValueUsd": 30.59833959512579,
+            "boughtTokens": 559.676892098,
+            "boughtValueUsd": 30.484423091216602,
+            "burnSignature": "4HdEp3kbwSgTjs9NboN2DEhYZTAN3NfwJ9opQnQrCjJKY3KnuQThAoN6NsoHrZ17Ya4G8iyWitctvCRpXYD3cQqL",
+            "createdAt": "2026-12-08T14:57:22.252Z"
+          }
+        ],
+        "page": {
+          "limit": 12,
+          "order": "desc",
+          "nextCursor": "eyJrIjoiYnV5YmFja3MiLCJvIjoiZGVzYyIsInYiOnsiYXQiOiIyMDI2LTEyLTA4IDE0OjU3OjIyLjI1Mjg3NyswMCIsImlkIjoiSGJleDhUYXFmTVdxQUY0ZzNQZXlHNHdQS3JhVEt0YUhwQlE2WXhzUHJWeVpTQ3Y3RVpna01zc29EOHBHM2ZXY2V5YXBYUnVWRGE4b1dmMXliekY5Q2ROIn19"
+        }
+      }
+    },
+    "burns": {
+      "status": "ok",
+      "fetchedAt": "2026-12-08T15:15:05+00:00",
+      "sourceAsOf": "2026-12-08T15:15:05.203Z",
+      "url": "https://www.stonkfun.xyz/api/public/v1/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/burns?limit=12",
+      "data": {
+        "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+        "totals": {
+          "symbol": "STONK",
+          "amountRaw": "240867248755312573",
+          "amountTokens": 240867248.75531256,
+          "valueUsdAtBurn": 24403821.583080724,
+          "burnCount": 55385,
+          "lastBurnAt": "2026-12-08T15:12:22.231Z"
+        },
+        "burns": [
+          {
+            "signature": "2qTYfunbif7chSg3rR8Yzt1wSnLtqgQR9Vsu7PkgcbuL2UPb58RUgqFZ8oEykMRi7vmz4oyuf6nHyj4WpkCjwh1r",
+            "symbol": "STONK",
+            "amountTokens": 260.725369526,
+            "valueUsdAtBurn": 14.24172499701399,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T15:12:22.231Z"
+          },
+          {
+            "signature": "VMrsMugCuDTbZBoePUBnPDPVBvGfiL2GhVeSfY2cSs2ZWhK4D46p61fFsCHL2rz6UVtj34gTmnDgoq6taFS51Fm",
+            "symbol": "STONK",
+            "amountTokens": 50.083467973,
+            "valueUsdAtBurn": 2.7358768757716465,
+            "source": "quote-revenue",
+            "burnedAt": "2026-12-08T15:11:29.115Z"
+          },
+          {
+            "signature": "3MRsbLtpTEhvWwd4ijiXWsL6xqLQp4sDspKY8F52eBASyJ3edAqiVjpv4LNmqgM1L7qB82zRiGsb1GwWTc5GPMjH",
+            "symbol": "STONK",
+            "amountTokens": 1118.697102018,
+            "valueUsdAtBurn": 60.77111349433579,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T15:07:32.446Z"
+          },
+          {
+            "signature": "3NPGiZanehx4SsfaxR9nWwnoewepumGRqiiMRBYAUuM3iUh29encL1ea5w9SHRoTcrogPJvUuHLeHhVvHpKdy8PN",
+            "symbol": "STONK",
+            "amountTokens": 115.559108923,
+            "valueUsdAtBurn": 6.292823950089572,
+            "source": "quote-revenue",
+            "burnedAt": "2026-12-08T15:06:28.047Z"
+          },
+          {
+            "signature": "4HdEp3kbwSgTjs9NboN2DEhYZTAN3NfwJ9opQnQrCjJKY3KnuQThAoN6NsoHrZ17Ya4G8iyWitctvCRpXYD3cQqL",
+            "symbol": "STONK",
+            "amountTokens": 1616.037851849,
+            "valueUsdAtBurn": 88.02218262489842,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T14:57:22.523Z"
+          },
+          {
+            "signature": "2i6xciVCw4ScdzykdDJptgh7nqoKc4kcjU4ozpyyW2TkXfnt5F4ky3jtyJ3RddyLasfjsCgYhbQcJZoRrrLDe47R",
+            "symbol": "STONK",
+            "amountTokens": 84.737637254,
+            "valueUsdAtBurn": 4.622386424475529,
+            "source": "quote-revenue",
+            "burnedAt": "2026-12-08T14:56:29.633Z"
+          },
+          {
+            "signature": "273sUUqsgRaa3pjZrRq8ziWaPu5oakmXphCM19zJMhFnfgdnAT3qEs225WF5v4J6G3jbXviTN8ip7DBTcDZaNWcs",
+            "symbol": "STONK",
+            "amountTokens": 296.490667445,
+            "valueUsdAtBurn": 16.204422444354183,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T14:52:41.257Z"
+          },
+          {
+            "signature": "2J1YYK11mGFMpedj8HRSZX1sn3zobAUJQMAr3CDLWLavTynfuVDdR3vFpyJW2nomUjUgNobHjF7cno8wPsD8Vync",
+            "symbol": "STONK",
+            "amountTokens": 654.042827838,
+            "valueUsdAtBurn": 36.531594849675606,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T14:47:34.565Z"
+          },
+          {
+            "signature": "5Yt9BCsYXyP4zu77ScBgY9r4KF3No8EHZFPvP6JmjnTDhs8Q9WLS5GiH52KNJB9BwnTs9zkngA77QKGZYTheR1cF",
+            "symbol": "STONK",
+            "amountTokens": 32.867905228,
+            "valueUsdAtBurn": 1.846605281991822,
+            "source": "quote-revenue",
+            "burnedAt": "2026-12-08T14:46:32.149Z"
+          },
+          {
+            "signature": "2SRmFMKYY2RXcLyMNvSUNuQvkSjAsPGRaZ8YgeQUsheNUwawhv5nXwN8cFSLsgcUucwrFm9VtPpsqV2bqp71Sy4R",
+            "symbol": "STONK",
+            "amountTokens": 481.264121403,
+            "valueUsdAtBurn": 26.975891520330073,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T14:42:20.035Z"
+          },
+          {
+            "signature": "52dEZYYKoBgRV3MDozGkhZLSLSK1cM1hgEFAegJqHUNn1bAMbkiUHoAeXvq4CHtasv2kVbX1XuBAmXuPJP5cZDja",
+            "symbol": "STONK",
+            "amountTokens": 186.175261884,
+            "valueUsdAtBurn": 10.51551071916481,
+            "source": "quote-revenue",
+            "burnedAt": "2026-12-08T14:41:26.968Z"
+          },
+          {
+            "signature": "2Lm2Vz2eFBAr6GRZnFkFRC3UbndNTGJs8Go8LaZCZABm9iwpkBhQbzkHyLePwG6FybgRKhm4cMzdcgKoDZ5LSNLr",
+            "symbol": "STONK",
+            "amountTokens": 602.212841763,
+            "valueUsdAtBurn": 33.98747737201381,
+            "source": "buyback",
+            "burnedAt": "2026-12-08T14:37:36.906Z"
+          }
+        ]
+      }
+    },
+    "holders": {
+      "status": "ok",
+      "fetchedAt": "2026-12-08T15:15:05+00:00",
+      "sourceAsOf": null,
+      "url": "https://api.rugcheck.xyz/v1/tokens/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx/report",
+      "data": {
+        "supply": 759087838.1061741,
+        "totalHolders": 358007,
+        "rows": [
+          {
+            "owner": "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit",
+            "accounts": [
+              "FwF5ddHTvMKBiWHVNjPjwGaxU55c96HeQ7TuQ9BnThXV"
+            ],
+            "tokens": 44537558.04969603,
+            "isPool": false,
+            "label": null,
+            "share": 5.867246952712544
+          },
+          {
+            "owner": "4j9kCRiUzPJ954qh8MQV4idnJB2HQ4daaNn4R6SrTBpL",
+            "accounts": [
+              "5JZCv8LLDnoFVJxhcqSVoBmdy9cn3kLNVLnwHAyRch3p"
+            ],
+            "tokens": 19805962.400516324,
+            "isPool": false,
+            "label": null,
+            "share": 2.609179255187336
+          },
+          {
+            "owner": "BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA",
+            "accounts": [
+              "2bMaGxkXCzYBeWCg4m4grTGNRYeCiDmCVQnTQFrJ8uN2"
+            ],
+            "tokens": 18840197.014066003,
+            "isPool": false,
+            "label": null,
+            "share": 2.481952162620581
+          },
+          {
+            "owner": "F5hkYsi8JxjyA2JHN5CA7MbnnhWubkXB2ZQB7Gkaxqs6",
+            "accounts": [
+              "3tXv7zJydwjR92mPBwCBXtdazUK8HHDc9CFFg5RgWLqd"
+            ],
+            "tokens": 14501435.56238041,
+            "isPool": false,
+            "label": null,
+            "share": 1.9103764853563738
+          },
+          {
+            "owner": "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU",
+            "accounts": [
+              "AGq6cYj6SYbEgLjtLRNtSyLqvNNTUy2qchLpC1DLiG7s"
+            ],
+            "tokens": 12464251.145347318,
+            "isPool": false,
+            "label": null,
+            "share": 1.6420037997768495
+          },
+          {
+            "owner": "7FDFjmRS6qtwbFHDhmPYNzJhuEdP9Rpfeeu3sKULEmsk",
+            "accounts": [
+              "F5JDuoBudSS7JCkrC56CEuGq31EGeTPCRMik5gkVqqbp"
+            ],
+            "tokens": 10213057.440330412,
+            "isPool": false,
+            "label": null,
+            "share": 1.3454381598064682
+          },
+          {
+            "owner": "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR",
+            "accounts": [
+              "8EiQw5zBbk2ZE7QB6poRU274sErgrxvYhui7qsrRGYsT"
+            ],
+            "tokens": 10133754.264503753,
+            "isPool": false,
+            "label": null,
+            "share": 1.3349909925821177
+          },
+          {
+            "owner": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+            "accounts": [
+              "EERy3mN8BosukCZPQvMNfLvfh7VRtm62Xje7QNWccYJn"
+            ],
+            "tokens": 9683033.456718262,
+            "isPool": true,
+            "label": "Orca AMM",
+            "share": 1.2756143585274897
+          },
+          {
+            "owner": "4Hw4QR35CHmfU99MRTZPUwU6h1zzToaw5yBW2pu6BP5x",
+            "accounts": [
+              "BFfmoEpEjGpZ9fwTyFYFDv9we5EX6rb4k6vjHXMwWBpN"
+            ],
+            "tokens": 9319352.155834036,
+            "isPool": false,
+            "label": null,
+            "share": 1.2277040532074144
+          },
+          {
+            "owner": "3cBB2ZyoNy8YEquSSzR2Rpggp9vcrfz4NcbCKHp7BzvT",
+            "accounts": [
+              "FJh6qqpXrDTotR1wo4h33wu1nyJCHRQu7ZvaewbrKoiS"
+            ],
+            "tokens": 8968182.46726833,
+            "isPool": false,
+            "label": null,
+            "share": 1.1814419909088234
+          },
+          {
+            "owner": "2pH2nqXnpX1t5hph5eKJ9cxbwxuY8XhoDEU6qrbQ7QWi",
+            "accounts": [
+              "9MPTvxqKr5UbQoqSvssSVmSPEQz9VAgvny31MYSkvp37"
+            ],
+            "tokens": 8479246.347044632,
+            "isPool": false,
+            "label": null,
+            "share": 1.117030983950323
+          },
+          {
+            "owner": "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs",
+            "accounts": [
+              "BD6qEpg2Fk12PDkpvYEyPN8Qr1ynWYWbtdQBNiq43AP8"
+            ],
+            "tokens": 7919737.222953197,
+            "isPool": false,
+            "label": null,
+            "share": 1.0433228969537853
+          },
+          {
+            "owner": "EC2f5DnHzuNRit1ExqghSifDbp1wgrzktsRRZCtU92MJ",
+            "accounts": [
+              "7pCXfcEu5e39QrRfM8csFebpHbeuwAj4gbZQFKrgjbKh"
+            ],
+            "tokens": 7847828.862072491,
+            "isPool": false,
+            "label": null,
+            "share": 1.0338499009089392
+          },
+          {
+            "owner": "EiGkkAwcwP7xLMeptcHH79C5JL1eNgrLR3jn9cXkmjR9",
+            "accounts": [
+              "AVvR4oWs5eDiM6hYd4jFfcwUjchX6SyyGmtBa25Pa1fN"
+            ],
+            "tokens": 7789940.08055078,
+            "isPool": false,
+            "label": null,
+            "share": 1.0262238030299198
+          },
+          {
+            "owner": "9wgzGsq7cLEp2iTZATwrRumnszhF2LX92t2pf3dRtWV2",
+            "accounts": [
+              "GDJT2kRDywJNzuGR1HdaP8K5FU1oLAyRLLjdXeMoWP6A"
+            ],
+            "tokens": 7633971.860667256,
+            "isPool": false,
+            "label": null,
+            "share": 1.0056770083042073
+          },
+          {
+            "owner": "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49",
+            "accounts": [
+              "64o3S5MH7iTZLYG5x79Q2aFNhbn4TERCoiVHXCAVNhhn"
+            ],
+            "tokens": 7475180.189102011,
+            "isPool": false,
+            "label": null,
+            "share": 0.9847582603551677
+          },
+          {
+            "owner": "3sFmaNV2HrJn3TwMioN1S5EP6o68WkyYigpBD1PaYDNt",
+            "accounts": [
+              "CU27iPVuMKfSLTxDFU3iWxh41vMoniZDysc8RcosDyvT"
+            ],
+            "tokens": 7458732.265088613,
+            "isPool": false,
+            "label": null,
+            "share": 0.9825914592041397
+          },
+          {
+            "owner": "CeTUL923tChZR8ov3FJgp4AsCFTbQarHMNBVHxHLwX6f",
+            "accounts": [
+              "DTabuu2G5H9AsKqzBKUSJCDCdjKeTKP94nZou8vtDgoi"
+            ],
+            "tokens": 5912181.003659172,
+            "isPool": false,
+            "label": null,
+            "share": 0.7788533430346215
+          },
+          {
+            "owner": "CMQgBRmmWBRitNDCCpj8ZTTwYMnhyRk5gTBfAHqW5Q9",
+            "accounts": [
+              "5vwhpgNNXeED6irNrwdujoCR6B34Lc24nk7HNiVZdPDD"
+            ],
+            "tokens": 5800609.484362523,
+            "isPool": false,
+            "label": null,
+            "share": 0.7641552391136042
+          },
+          {
+            "owner": "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ",
+            "accounts": [
+              "4isVvUkbADgXPPB9AhC3VfprPCu1pSQbZTTi7JnbHQ1R"
+            ],
+            "tokens": 5253945.52876658,
+            "isPool": false,
+            "label": null,
+            "share": 0.6921393368486174
+          }
+        ],
+        "sampleAccountCount": 20,
+        "topTenNonPoolShare": 20.717364836108832,
+        "samplePoolShare": 1.2756143585274897,
+        "sampleNonPoolShare": 29.028936083861833,
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "metadataMutable": false
       }
     },
     "priceHistory": {
       "status": "ok",
-      "fetchedAt": "2026-12-08T14:39:57+00:00",
+      "fetchedAt": "2026-12-08T15:15:05+00:00",
       "sourceAsOf": null,
       "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49/ohlcv/day?aggregate=1&limit=100&currency=usd&token=base",
       "data": {
@@ -5348,8 +5312,8 @@
             0.04736100294721692,
             0.05709398490357704,
             0.047277472509835765,
-            0.05661081171169838,
-            96885.53998687628
+            0.0548325994719585,
+            105377.44102057692
           ]
         ]
       }
@@ -5357,28 +5321,28 @@
   },
   "holderBaseline": {
     "firstObservationAt": "2026-11-14T18:33:11+00:00",
-    "baselineAt": "2026-12-07T14:39:52+00:00",
+    "baselineAt": "2026-12-07T15:39:47+00:00",
     "balances": {
       "Beqv6dzTcjV2eodo8RRXCiCcnSYrS1vkQKhfqwHXqeit": 44465286.45276403,
-      "BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA": 20212858.126572706,
+      "BmDYcavQw3hKZAvXQt5QMkj5dBtpmhCCGJkH26SRkPxA": 20170871.606572706,
       "4j9kCRiUzPJ954qh8MQV4idnJB2HQ4daaNn4R6SrTBpL": 19805962.400516324,
       "F5hkYsi8JxjyA2JHN5CA7MbnnhWubkXB2ZQB7Gkaxqs6": 14501435.56238041,
-      "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU": 12433016.186027931,
-      "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": 12213327.910785165,
+      "9BMzTpSo4URse1oN666pmexhdjpU1vA5p7LtroCFQdLU": 12436850.991921976,
+      "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": 11058761.465191953,
       "7FDFjmRS6qtwbFHDhmPYNzJhuEdP9Rpfeeu3sKULEmsk": 10213057.440330412,
       "4UrFSCrGxgoCtCUBAEZq7ZmPK3Pczkxx7PwYnkBMi1KR": 10133754.264503753,
       "4Hw4QR35CHmfU99MRTZPUwU6h1zzToaw5yBW2pu6BP5x": 9319352.155834036,
       "3cBB2ZyoNy8YEquSSzR2Rpggp9vcrfz4NcbCKHp7BzvT": 8968182.46726833,
       "2pH2nqXnpX1t5hph5eKJ9cxbwxuY8XhoDEU6qrbQ7QWi": 8479246.347044632,
-      "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": 8385332.648583504,
-      "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs": 7919419.736693842,
+      "7a8xxAJBELDo6P9dikSYctdw6ce8F4mWr3ahcAD8Ao49": 8038492.339679468,
+      "Bmi9zf27MNN5pjCtyv2Y15TDQoYgcbcmPTxvEoQ6UwWs": 7919456.463414432,
       "EC2f5DnHzuNRit1ExqghSifDbp1wgrzktsRRZCtU92MJ": 7856297.256955636,
       "EiGkkAwcwP7xLMeptcHH79C5JL1eNgrLR3jn9cXkmjR9": 7789940.08055078,
       "9wgzGsq7cLEp2iTZATwrRumnszhF2LX92t2pf3dRtWV2": 7633971.860667256,
       "3sFmaNV2HrJn3TwMioN1S5EP6o68WkyYigpBD1PaYDNt": 7458732.265088613,
       "CeTUL923tChZR8ov3FJgp4AsCFTbQarHMNBVHxHLwX6f": 5912181.003659172,
       "CMQgBRmmWBRitNDCCpj8ZTTwYMnhyRk5gTBfAHqW5Q9": 5800609.484362523,
-      "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ": 5114014.631960913
+      "ASTyfSima4LLAdDgoFGkgqoKowG1LZFDr9fAQrg7iaJZ": 5097489.321960913
     }
   }
 }
